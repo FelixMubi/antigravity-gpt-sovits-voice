@@ -1,0 +1,1321 @@
+{
+  "schema": 1,
+  "modelscopeRevision": "afe9e5fe34392e87739b9a8445ce5028c0d2ab65",
+  "dependencies": {
+    "v4": [
+      {
+        "path": "GPT_SoVITS/pretrained_models/gsv-v4-pretrained/s2Gv4.pth",
+        "bytes": 769025545,
+        "sha256": "906fe22f48c3e037a389df291d4d32a9414e15dbb8f9628643e83aaced109ea4",
+        "source": "https://huggingface.co/lj1995/GPT-SoVITS/resolve/8f8857563c040d542de108a2c18b0425abd6c9c5/gsv-v4-pretrained/s2Gv4.pth"
+      },
+      {
+        "path": "GPT_SoVITS/pretrained_models/gsv-v4-pretrained/vocoder.pth",
+        "bytes": 57781109,
+        "sha256": "4d611913df7b12d49e8976c944558d2d096816365edfc6c35a9e85b67dd14ed9",
+        "source": "https://huggingface.co/lj1995/GPT-SoVITS/resolve/8f8857563c040d542de108a2c18b0425abd6c9c5/gsv-v4-pretrained/vocoder.pth"
+      }
+    ]
+  },
+  "legacy": {
+    "role_e2bcf2c8ba0d6f003c7d": {
+      "id": "role_e2bcf2c8ba0d6f003c7d",
+      "key": "cyrene",
+      "game": "崩坏：星穹铁道",
+      "name": "昔涟",
+      "version": "v2Pro",
+      "source": "https://huggingface.co/ildyrasm/HSR-Cyrene-GPT-SoVITS",
+      "profiles": {
+        "cyrene": {
+          "label": "昔涟中文 V2Pro（问候标准声线）",
+          "config_yaml": "configs/cyrene_tts_infer.yaml",
+          "ref_audio_path": "assets/cyrene/greeting.mp3",
+          "prompt_text": "嗨，好久不见！接下来…想如何度过美妙的双人时间呢？",
+          "prompt_lang": "zh",
+          "text_lang": "zh",
+          "speed_factor": 0.88,
+          "fragment_interval": 0.32,
+          "top_k": 15,
+          "top_p": 1,
+          "temperature": 0.7,
+          "text_split_method": "cut5",
+          "version": "v2Pro"
+        },
+        "cyrene_gentle": {
+          "label": "昔涟中文 V2Pro（轻柔细语声线）",
+          "config_yaml": "configs/cyrene_tts_infer.yaml",
+          "ref_audio_path": "assets/cyrene/gentle.mp3",
+          "prompt_text": "是想好好准备一下，还是…想听我多说说话？",
+          "prompt_lang": "zh",
+          "text_lang": "zh",
+          "speed_factor": 0.88,
+          "fragment_interval": 0.35,
+          "top_k": 15,
+          "top_p": 1,
+          "temperature": 0.7,
+          "text_split_method": "cut5",
+          "version": "v2Pro"
+        },
+        "cyrene_reassuring": {
+          "label": "昔涟中文 V2Pro（温婉安抚声线）",
+          "config_yaml": "configs/cyrene_tts_infer.yaml",
+          "ref_audio_path": "assets/cyrene/reassuring.mp3",
+          "prompt_text": "别担心，我们还有好多好多时间。",
+          "prompt_lang": "zh",
+          "text_lang": "zh",
+          "speed_factor": 0.88,
+          "fragment_interval": 0.35,
+          "top_k": 15,
+          "top_p": 1,
+          "temperature": 0.7,
+          "text_split_method": "cut5",
+          "version": "v2Pro"
+        }
+      },
+      "files": [
+        {
+          "kind": "gpt",
+          "target": "GPT_weights_v2Pro/cyrene-cn-e15.ckpt",
+          "source": {
+            "type": "url",
+            "url": "https://huggingface.co/ildyrasm/HSR-Cyrene-GPT-SoVITS/resolve/main/Cyrene-e15.ckpt?download=true",
+            "bytes": 155313312,
+            "sha256": "8330820f44c5b8641c8af342ac4f19c168743e867f009119a7612b64e6188cea"
+          }
+        },
+        {
+          "kind": "sovits",
+          "target": "SoVITS_weights_v2Pro/cyrene-cn-e8.pth",
+          "source": {
+            "type": "url",
+            "url": "https://huggingface.co/ildyrasm/HSR-Cyrene-GPT-SoVITS/resolve/main/Cyrene_e8_s128.pth?download=true",
+            "bytes": 134946355,
+            "sha256": "bfce01d8e0161e16ca2b94100b51e499a6e808f02360b7805a67c213908f5902"
+          }
+        },
+        {
+          "kind": "reference",
+          "target": "assets/cyrene/greeting.mp3",
+          "source": {
+            "type": "url",
+            "url": "https://patchwiki.biligame.com/images/sr/7/70/1r7hwx30opgaml27jrhf1q0aebt0iys.mp3",
+            "sha256": "7cd6d3fe75ee66e9d5e8b4ad45cff2b6f3c29b7a0cc1fdecb270a764506059d8",
+            "bytes": 235244
+          }
+        },
+        {
+          "kind": "reference",
+          "target": "assets/cyrene/gentle.mp3",
+          "source": {
+            "type": "url",
+            "url": "https://patchwiki.biligame.com/images/sr/c/c5/2uouter22lfw6errsd9xjjjkulk27b3.mp3",
+            "sha256": "4b4a249003ab4abce3d67d527368b18685833d00a391b4906c72aea33c863ae1",
+            "bytes": 214124
+          }
+        },
+        {
+          "kind": "reference",
+          "target": "assets/cyrene/reassuring.mp3",
+          "source": {
+            "type": "url",
+            "url": "https://patchwiki.biligame.com/images/sr/9/9d/71jap120uvwc0r13l857349jktpi3sm.mp3",
+            "sha256": "b5b0610f61cd76bd9d4a191a99638027a1e2157e51f968741e9c3d88cec83cd5",
+            "bytes": 129644
+          }
+        }
+      ],
+      "dependencies": [],
+      "yaml": {
+        "configs/cyrene_tts_infer.yaml": "custom:\n  bert_base_path: GPT_SoVITS/pretrained_models/chinese-roberta-wwm-ext-large\n  cnhuhbert_base_path: GPT_SoVITS/pretrained_models/chinese-hubert-base\n  device: cpu\n  is_half: false\n  t2s_weights_path: GPT_weights_v2Pro/cyrene-cn-e15.ckpt\n  version: v2Pro\n  vits_weights_path: SoVITS_weights_v2Pro/cyrene-cn-e8.pth\nv2:\n  bert_base_path: GPT_SoVITS/pretrained_models/chinese-roberta-wwm-ext-large\n  cnhuhbert_base_path: GPT_SoVITS/pretrained_models/chinese-hubert-base\n  device: cpu\n  is_half: false\n  t2s_weights_path: GPT_SoVITS/pretrained_models/gsv-v2final-pretrained/s1bert25hz-5kh-longer-epoch=12-step=369668.ckpt\n  version: v2\n  vits_weights_path: GPT_SoVITS/pretrained_models/gsv-v2final-pretrained/s2G2333k.pth\nv2Pro:\n  bert_base_path: GPT_SoVITS/pretrained_models/chinese-roberta-wwm-ext-large\n  cnhuhbert_base_path: GPT_SoVITS/pretrained_models/chinese-hubert-base\n  device: cpu\n  is_half: false\n  t2s_weights_path: GPT_weights_v2Pro/cyrene-cn-e15.ckpt\n  version: v2Pro\n  vits_weights_path: SoVITS_weights_v2Pro/cyrene-cn-e8.pth\n"
+      },
+      "legacy": true
+    },
+    "role_e5af720d839838dae1ac": {
+      "id": "role_e5af720d839838dae1ac",
+      "key": "castorice",
+      "game": "崩坏：星穹铁道",
+      "name": "遐蝶",
+      "version": "v2ProPlus",
+      "source": "https://modelscope.cn/models/aihobbyist/GPT-SoVITS_Model_Collection/resolve/4b07c4b1bb4e120da869771faf5de1f8e932134c/%E6%98%9F%E7%A9%B9%E9%93%81%E9%81%93/%E4%B8%AD%E6%96%87/%E9%81%90%E8%9D%B6.zip",
+      "profiles": {
+        "castorice": {
+          "label": "遐蝶 · 中文",
+          "version": "v2ProPlus",
+          "config_yaml": "configs/castorice_tts_infer.yaml",
+          "ref_audio_path": "assets/castorice/reference.wav",
+          "prompt_text": "这样的太阳…恐怕无法温暖来世的冥界。",
+          "prompt_lang": "zh",
+          "text_lang": "zh",
+          "speed_factor": 1,
+          "fragment_interval": 0.32,
+          "top_k": 15,
+          "top_p": 1,
+          "temperature": 0.7,
+          "text_split_method": "cut5"
+        }
+      },
+      "files": [
+        {
+          "kind": "gpt",
+          "target": "GPT_weights_v2ProPlus/castorice-cn-e10.ckpt",
+          "source": {
+            "type": "archive",
+            "archive": {
+              "url": "https://modelscope.cn/models/aihobbyist/GPT-SoVITS_Model_Collection/resolve/4b07c4b1bb4e120da869771faf5de1f8e932134c/%E6%98%9F%E7%A9%B9%E9%93%81%E9%81%93/%E4%B8%AD%E6%96%87/%E9%81%90%E8%9D%B6.zip",
+              "bytes": 305112514,
+              "sha256": "44081c505c00fbdb8142827cef2ce8a3c82ac5dfd0d0cb57ec5e77070a52c7c8"
+            },
+            "member": "v2ProPlus/遐蝶/遐蝶-e10.ckpt",
+            "ranged": false,
+            "normalize": false
+          }
+        },
+        {
+          "kind": "sovits",
+          "target": "SoVITS_weights_v2ProPlus/castorice-cn-e10.pth",
+          "source": {
+            "type": "archive",
+            "archive": {
+              "url": "https://modelscope.cn/models/aihobbyist/GPT-SoVITS_Model_Collection/resolve/4b07c4b1bb4e120da869771faf5de1f8e932134c/%E6%98%9F%E7%A9%B9%E9%93%81%E9%81%93/%E4%B8%AD%E6%96%87/%E9%81%90%E8%9D%B6.zip",
+              "bytes": 305112514,
+              "sha256": "44081c505c00fbdb8142827cef2ce8a3c82ac5dfd0d0cb57ec5e77070a52c7c8"
+            },
+            "member": "v2ProPlus/遐蝶/遐蝶_e10_s450.pth",
+            "ranged": false,
+            "normalize": false
+          }
+        },
+        {
+          "kind": "reference",
+          "target": "assets/castorice/reference.wav",
+          "source": {
+            "type": "archive",
+            "archive": {
+              "url": "https://modelscope.cn/models/aihobbyist/GPT-SoVITS_Model_Collection/resolve/4b07c4b1bb4e120da869771faf5de1f8e932134c/%E6%98%9F%E7%A9%B9%E9%93%81%E9%81%93/%E4%B8%AD%E6%96%87/%E9%81%90%E8%9D%B6.zip",
+              "bytes": 305112514,
+              "sha256": "44081c505c00fbdb8142827cef2ce8a3c82ac5dfd0d0cb57ec5e77070a52c7c8"
+            },
+            "member": "v2ProPlus/遐蝶/reference_audios/中文/emotions/【中立】这样的太阳…恐怕无法温暖来世的冥界。.wav",
+            "ranged": false,
+            "normalize": false
+          }
+        }
+      ],
+      "dependencies": [],
+      "yaml": {
+        "configs/castorice_tts_infer.yaml": "custom:\n  bert_base_path: GPT_SoVITS/pretrained_models/chinese-roberta-wwm-ext-large\n  cnhuhbert_base_path: GPT_SoVITS/pretrained_models/chinese-hubert-base\n  device: cpu\n  is_half: false\n  t2s_weights_path: GPT_weights_v2ProPlus/castorice-cn-e10.ckpt\n  version: v2ProPlus\n  vits_weights_path: SoVITS_weights_v2ProPlus/castorice-cn-e10.pth\n"
+      },
+      "legacy": true
+    },
+    "role_7b76b635b826bd4b2cee": {
+      "id": "role_7b76b635b826bd4b2cee",
+      "key": "nahida",
+      "game": "原神",
+      "name": "纳西妲",
+      "version": "v2",
+      "source": "https://huggingface.co/BigPancake01/GPT-SoVITS_Mihoyo/tree/1c22008960a57038f5469a7dc455613dac9733da",
+      "profiles": {
+        "nahida": {
+          "label": "纳西妲 · 中文",
+          "version": "v2",
+          "config_yaml": "configs/nahida_tts_infer.yaml",
+          "ref_audio_path": "assets/nahida/reference.wav",
+          "prompt_text": "很抱歉地告诉大家，根据我们的调查，在梦境的背后隐藏着某种阴谋。",
+          "prompt_lang": "zh",
+          "text_lang": "zh",
+          "speed_factor": 1,
+          "fragment_interval": 0.32,
+          "top_k": 15,
+          "top_p": 1,
+          "temperature": 0.7,
+          "text_split_method": "cut5"
+        }
+      },
+      "files": [
+        {
+          "kind": "gpt",
+          "target": "GPT_weights_v2/nahida-cn-e15.ckpt",
+          "source": {
+            "type": "url",
+            "url": "https://huggingface.co/BigPancake01/GPT-SoVITS_Mihoyo/resolve/1c22008960a57038f5469a7dc455613dac9733da/GPT_models/Nahida/Nahida-e15.ckpt",
+            "bytes": 155312359,
+            "sha256": "180d811212f94810e058154f7c7820e8456082f0e3a251d86f0de90c195e2123"
+          }
+        },
+        {
+          "kind": "sovits",
+          "target": "SoVITS_weights_v2/nahida-cn-e8.pth",
+          "source": {
+            "type": "url",
+            "url": "https://huggingface.co/BigPancake01/GPT-SoVITS_Mihoyo/resolve/1c22008960a57038f5469a7dc455613dac9733da/VITS_models/Nahida/Nahida_e8_s1200.pth",
+            "bytes": 85007879,
+            "sha256": "6c34fa93ef234fe10a7cbac429f8c7d60bf54ee5e6452cc29329f3f64b5e6cdd"
+          }
+        },
+        {
+          "kind": "reference",
+          "target": "assets/nahida/reference.wav",
+          "source": {
+            "type": "archive",
+            "archive": {
+              "url": "https://modelscope.cn/models/aihobbyist/GPT-SoVITS_Model_Collection/resolve/150d7178d5efa5c97ef1ac3dd368ed7f01279124/%E5%8E%9F%E7%A5%9E/%E4%B8%AD%E6%96%87/%E7%BA%B3%E8%A5%BF%E5%A6%B2_ZH.zip",
+              "bytes": 213492531,
+              "sha256": "77c7f678858d74d53dc940152b17acd59d6f356112100570200ee70a9a3bb16a"
+            },
+            "member": "v4/纳西妲_ZH/reference_audios/中文/emotions/【默认】很抱歉地告诉大家，根据我们的调查，在梦境的背后隐藏着某种阴谋。.wav",
+            "ranged": true,
+            "normalize": false
+          }
+        }
+      ],
+      "dependencies": [],
+      "yaml": {
+        "configs/nahida_tts_infer.yaml": "custom:\n  bert_base_path: GPT_SoVITS/pretrained_models/chinese-roberta-wwm-ext-large\n  cnhuhbert_base_path: GPT_SoVITS/pretrained_models/chinese-hubert-base\n  device: cpu\n  is_half: false\n  t2s_weights_path: GPT_weights_v2/nahida-cn-e15.ckpt\n  version: v2\n  vits_weights_path: SoVITS_weights_v2/nahida-cn-e8.pth\n"
+      },
+      "legacy": true
+    },
+    "role_f00312eb063b58234a46": {
+      "id": "role_f00312eb063b58234a46",
+      "key": "firefly",
+      "game": "崩坏：星穹铁道",
+      "name": "流萤",
+      "version": "v2ProPlus",
+      "source": "https://modelscope.cn/models/aihobbyist/GPT-SoVITS_Model_Collection/resolve/4b07c4b1bb4e120da869771faf5de1f8e932134c/%E6%98%9F%E7%A9%B9%E9%93%81%E9%81%93/%E4%B8%AD%E6%96%87/%E6%B5%81%E8%90%A4.zip",
+      "profiles": {
+        "firefly": {
+          "label": "流萤 · 中文",
+          "version": "v2ProPlus",
+          "config_yaml": "configs/firefly_tts_infer.yaml",
+          "ref_audio_path": "assets/firefly/reference.wav",
+          "prompt_text": "我最喜欢这家店的橡木蛋糕卷，每天都要吃一个。",
+          "prompt_lang": "zh",
+          "text_lang": "zh",
+          "speed_factor": 1,
+          "fragment_interval": 0.32,
+          "top_k": 15,
+          "top_p": 1,
+          "temperature": 0.7,
+          "text_split_method": "cut5"
+        }
+      },
+      "files": [
+        {
+          "kind": "gpt",
+          "target": "GPT_weights_v2ProPlus/firefly-cn-e10.ckpt",
+          "source": {
+            "type": "archive",
+            "archive": {
+              "url": "https://modelscope.cn/models/aihobbyist/GPT-SoVITS_Model_Collection/resolve/4b07c4b1bb4e120da869771faf5de1f8e932134c/%E6%98%9F%E7%A9%B9%E9%93%81%E9%81%93/%E4%B8%AD%E6%96%87/%E6%B5%81%E8%90%A4.zip",
+              "bytes": 305018327,
+              "sha256": "536c1c69742f169b14f18f46ce0a407248b7075f0f39a85032952ea5aaf45cdc"
+            },
+            "member": "v2ProPlus/流萤/流萤-e10.ckpt",
+            "ranged": false,
+            "normalize": false
+          }
+        },
+        {
+          "kind": "sovits",
+          "target": "SoVITS_weights_v2ProPlus/firefly-cn-e10.pth",
+          "source": {
+            "type": "archive",
+            "archive": {
+              "url": "https://modelscope.cn/models/aihobbyist/GPT-SoVITS_Model_Collection/resolve/4b07c4b1bb4e120da869771faf5de1f8e932134c/%E6%98%9F%E7%A9%B9%E9%93%81%E9%81%93/%E4%B8%AD%E6%96%87/%E6%B5%81%E8%90%A4.zip",
+              "bytes": 305018327,
+              "sha256": "536c1c69742f169b14f18f46ce0a407248b7075f0f39a85032952ea5aaf45cdc"
+            },
+            "member": "v2ProPlus/流萤/流萤_e10_s250.pth",
+            "ranged": false,
+            "normalize": false
+          }
+        },
+        {
+          "kind": "reference",
+          "target": "assets/firefly/reference.wav",
+          "source": {
+            "type": "archive",
+            "archive": {
+              "url": "https://modelscope.cn/models/aihobbyist/GPT-SoVITS_Model_Collection/resolve/4b07c4b1bb4e120da869771faf5de1f8e932134c/%E6%98%9F%E7%A9%B9%E9%93%81%E9%81%93/%E4%B8%AD%E6%96%87/%E6%B5%81%E8%90%A4.zip",
+              "bytes": 305018327,
+              "sha256": "536c1c69742f169b14f18f46ce0a407248b7075f0f39a85032952ea5aaf45cdc"
+            },
+            "member": "v2ProPlus/流萤/reference_audios/中文/emotions/【开心】我最喜欢这家店的橡木蛋糕卷，每天都要吃一个。.wav",
+            "ranged": false,
+            "normalize": false
+          }
+        }
+      ],
+      "dependencies": [],
+      "yaml": {
+        "configs/firefly_tts_infer.yaml": "custom:\n  bert_base_path: GPT_SoVITS/pretrained_models/chinese-roberta-wwm-ext-large\n  cnhuhbert_base_path: GPT_SoVITS/pretrained_models/chinese-hubert-base\n  device: cpu\n  is_half: false\n  t2s_weights_path: GPT_weights_v2ProPlus/firefly-cn-e10.ckpt\n  version: v2ProPlus\n  vits_weights_path: SoVITS_weights_v2ProPlus/firefly-cn-e10.pth\n"
+      },
+      "legacy": true
+    },
+    "role_14b99358ae2dc1d65b8e": {
+      "id": "role_14b99358ae2dc1d65b8e",
+      "key": "murasame",
+      "game": "千恋＊万花",
+      "name": "丛雨",
+      "version": "v2Pro",
+      "source": "https://huggingface.co/cubewhy/Murasame-chan-GPT-SoVits/tree/4ed640e7a5137682c353aebd8687f0d31b39d158",
+      "profiles": {
+        "murasame": {
+          "label": "丛雨 · 中文合成",
+          "version": "v2Pro",
+          "config_yaml": "configs/murasame_tts_infer.yaml",
+          "ref_audio_path": "assets/murasame/reference.wav",
+          "prompt_text": "ふむ、おぬしが我輩のご主人か?",
+          "prompt_lang": "ja",
+          "text_lang": "zh",
+          "speed_factor": 1,
+          "fragment_interval": 0.32,
+          "top_k": 15,
+          "top_p": 1,
+          "temperature": 0.7,
+          "text_split_method": "cut5"
+        }
+      },
+      "files": [
+        {
+          "kind": "gpt",
+          "target": "GPT_weights_v2Pro/murasame-chan-e15.ckpt",
+          "source": {
+            "type": "url",
+            "url": "https://huggingface.co/cubewhy/Murasame-chan-GPT-SoVits/resolve/4ed640e7a5137682c353aebd8687f0d31b39d158/murasame-chan-e15.ckpt",
+            "bytes": 155313376,
+            "sha256": "715590d179015ac0fc33b6e059d7a84bcfd8035a285300c7b7375634fc64995f"
+          }
+        },
+        {
+          "kind": "sovits",
+          "target": "SoVITS_weights_v2Pro/murasame-chan_e8_s5512.pth",
+          "source": {
+            "type": "url",
+            "url": "https://huggingface.co/cubewhy/Murasame-chan-GPT-SoVits/resolve/4ed640e7a5137682c353aebd8687f0d31b39d158/murasame-chan_e8_s5512.pth",
+            "bytes": 134946419,
+            "sha256": "f5c6698d5e9add1e495fffccd789d05318a9877e095000419b600f23105ad516"
+          }
+        },
+        {
+          "kind": "reference",
+          "target": "assets/murasame/reference.wav",
+          "source": {
+            "type": "small_audio",
+            "url": "https://raw.githubusercontent.com/cubewhy/murasame-chan-desktop-pet/adc77e662d98118eb0ccb0ae467cb33cd44c7d60/resources/ref_audio.ogg",
+            "normalize": true,
+            "max_bytes": 2000000
+          }
+        }
+      ],
+      "dependencies": [],
+      "yaml": {
+        "configs/murasame_tts_infer.yaml": "custom:\n  bert_base_path: GPT_SoVITS/pretrained_models/chinese-roberta-wwm-ext-large\n  cnhuhbert_base_path: GPT_SoVITS/pretrained_models/chinese-hubert-base\n  device: cpu\n  is_half: false\n  t2s_weights_path: GPT_weights_v2Pro/murasame-chan-e15.ckpt\n  version: v2Pro\n  vits_weights_path: SoVITS_weights_v2Pro/murasame-chan_e8_s5512.pth\n"
+      },
+      "legacy": true
+    },
+    "role_d01149bcc1d73d72728b": {
+      "id": "role_d01149bcc1d73d72728b",
+      "key": "sparkle",
+      "game": "崩坏：星穹铁道",
+      "name": "花火",
+      "version": "v2ProPlus",
+      "source": "https://modelscope.cn/models/aihobbyist/GPT-SoVITS_Model_Collection/resolve/4b07c4b1bb4e120da869771faf5de1f8e932134c/%E6%98%9F%E7%A9%B9%E9%93%81%E9%81%93/%E4%B8%AD%E6%96%87/%E8%8A%B1%E7%81%AB.zip",
+      "profiles": {
+        "sparkle": {
+          "label": "花火 · 中文",
+          "version": "v2ProPlus",
+          "config_yaml": "configs/sparkle_tts_infer.yaml",
+          "ref_audio_path": "assets/sparkle/reference.wav",
+          "prompt_text": "最近想根据性格给自己打造一个全新面具，换一副样子玩玩。有没有什么推荐？",
+          "prompt_lang": "zh",
+          "text_lang": "zh",
+          "speed_factor": 1,
+          "fragment_interval": 0.32,
+          "top_k": 15,
+          "top_p": 1,
+          "temperature": 0.7,
+          "text_split_method": "cut5"
+        }
+      },
+      "files": [
+        {
+          "kind": "gpt",
+          "target": "GPT_weights_v2ProPlus/sparkle-cn-e10.ckpt",
+          "source": {
+            "type": "archive",
+            "archive": {
+              "url": "https://modelscope.cn/models/aihobbyist/GPT-SoVITS_Model_Collection/resolve/4b07c4b1bb4e120da869771faf5de1f8e932134c/%E6%98%9F%E7%A9%B9%E9%93%81%E9%81%93/%E4%B8%AD%E6%96%87/%E8%8A%B1%E7%81%AB.zip",
+              "bytes": 305250362,
+              "sha256": "562fee3ace0ca391011348a834889e7c37d721302c4ca35af921e58ccce8b0df"
+            },
+            "member": "v2ProPlus/花火/花火-e10.ckpt",
+            "ranged": false,
+            "normalize": false
+          }
+        },
+        {
+          "kind": "sovits",
+          "target": "SoVITS_weights_v2ProPlus/sparkle-cn-e10.pth",
+          "source": {
+            "type": "archive",
+            "archive": {
+              "url": "https://modelscope.cn/models/aihobbyist/GPT-SoVITS_Model_Collection/resolve/4b07c4b1bb4e120da869771faf5de1f8e932134c/%E6%98%9F%E7%A9%B9%E9%93%81%E9%81%93/%E4%B8%AD%E6%96%87/%E8%8A%B1%E7%81%AB.zip",
+              "bytes": 305250362,
+              "sha256": "562fee3ace0ca391011348a834889e7c37d721302c4ca35af921e58ccce8b0df"
+            },
+            "member": "v2ProPlus/花火/花火_e10_s80.pth",
+            "ranged": false,
+            "normalize": false
+          }
+        },
+        {
+          "kind": "reference",
+          "target": "assets/sparkle/reference.wav",
+          "source": {
+            "type": "archive",
+            "archive": {
+              "url": "https://modelscope.cn/models/aihobbyist/GPT-SoVITS_Model_Collection/resolve/4b07c4b1bb4e120da869771faf5de1f8e932134c/%E6%98%9F%E7%A9%B9%E9%93%81%E9%81%93/%E4%B8%AD%E6%96%87/%E8%8A%B1%E7%81%AB.zip",
+              "bytes": 305250362,
+              "sha256": "562fee3ace0ca391011348a834889e7c37d721302c4ca35af921e58ccce8b0df"
+            },
+            "member": "v2ProPlus/花火/reference_audios/中文/emotions/【开心】最近想根据性格给自己打造一个全新面具，换一副样子玩玩。有没有什么推荐？.wav",
+            "ranged": false,
+            "normalize": true
+          }
+        }
+      ],
+      "dependencies": [],
+      "yaml": {
+        "configs/sparkle_tts_infer.yaml": "custom:\n  bert_base_path: GPT_SoVITS/pretrained_models/chinese-roberta-wwm-ext-large\n  cnhuhbert_base_path: GPT_SoVITS/pretrained_models/chinese-hubert-base\n  device: cpu\n  is_half: false\n  t2s_weights_path: GPT_weights_v2ProPlus/sparkle-cn-e10.ckpt\n  version: v2ProPlus\n  vits_weights_path: SoVITS_weights_v2ProPlus/sparkle-cn-e10.pth\n"
+      },
+      "legacy": true
+    },
+    "role_3b3965cb168fda572116": {
+      "id": "role_3b3965cb168fda572116",
+      "key": "elysia",
+      "game": "崩坏3",
+      "name": "爱莉希雅",
+      "version": "v4",
+      "source": "https://modelscope.cn/models/aihobbyist/GPT-SoVITS_Model_Collection/resolve/150d7178d5efa5c97ef1ac3dd368ed7f01279124/%E5%B4%A9%E5%9D%8F%E4%B8%89/%E4%B8%AD%E6%96%87/%E7%88%B1%E8%8E%89%E5%B8%8C%E9%9B%85.zip",
+      "profiles": {
+        "elysia": {
+          "label": "爱莉希雅 · 中文",
+          "version": "v4",
+          "config_yaml": "configs/elysia_tts_infer.yaml",
+          "ref_audio_path": "assets/elysia/reference.wav",
+          "prompt_text": "由此点亮名为未来的奇迹。",
+          "prompt_lang": "zh",
+          "text_lang": "zh",
+          "speed_factor": 1,
+          "fragment_interval": 0.32,
+          "top_k": 15,
+          "top_p": 1,
+          "temperature": 0.7,
+          "text_split_method": "cut5",
+          "sample_steps": 16,
+          "max_chars_per_request": 24
+        }
+      },
+      "files": [
+        {
+          "kind": "gpt",
+          "target": "GPT_weights_v4/elysia-cn-e10.ckpt",
+          "source": {
+            "type": "archive",
+            "archive": {
+              "url": "https://modelscope.cn/models/aihobbyist/GPT-SoVITS_Model_Collection/resolve/150d7178d5efa5c97ef1ac3dd368ed7f01279124/%E5%B4%A9%E5%9D%8F%E4%B8%89/%E4%B8%AD%E6%96%87/%E7%88%B1%E8%8E%89%E5%B8%8C%E9%9B%85.zip",
+              "bytes": 213243580,
+              "sha256": "38e5997db605ef864ad26c4d2a8e69bfe7fc6ff9beadac919047698a8ca7c561"
+            },
+            "member": "v4/爱莉希雅/爱莉希雅-e10.ckpt",
+            "ranged": false,
+            "normalize": false
+          }
+        },
+        {
+          "kind": "sovits",
+          "target": "SoVITS_weights_v4/elysia-cn-e10-lora32.pth",
+          "source": {
+            "type": "archive",
+            "archive": {
+              "url": "https://modelscope.cn/models/aihobbyist/GPT-SoVITS_Model_Collection/resolve/150d7178d5efa5c97ef1ac3dd368ed7f01279124/%E5%B4%A9%E5%9D%8F%E4%B8%89/%E4%B8%AD%E6%96%87/%E7%88%B1%E8%8E%89%E5%B8%8C%E9%9B%85.zip",
+              "bytes": 213243580,
+              "sha256": "38e5997db605ef864ad26c4d2a8e69bfe7fc6ff9beadac919047698a8ca7c561"
+            },
+            "member": "v4/爱莉希雅/爱莉希雅_e10_s270_l32.pth",
+            "ranged": false,
+            "normalize": false
+          }
+        },
+        {
+          "kind": "reference",
+          "target": "assets/elysia/reference.wav",
+          "source": {
+            "type": "archive",
+            "archive": {
+              "url": "https://modelscope.cn/models/aihobbyist/GPT-SoVITS_Model_Collection/resolve/150d7178d5efa5c97ef1ac3dd368ed7f01279124/%E5%B4%A9%E5%9D%8F%E4%B8%89/%E4%B8%AD%E6%96%87/%E7%88%B1%E8%8E%89%E5%B8%8C%E9%9B%85.zip",
+              "bytes": 213243580,
+              "sha256": "38e5997db605ef864ad26c4d2a8e69bfe7fc6ff9beadac919047698a8ca7c561"
+            },
+            "member": "v4/爱莉希雅/reference_audios/中文/emotions/【默认】由此点亮名为未来的奇迹。.wav",
+            "ranged": false,
+            "normalize": true
+          }
+        }
+      ],
+      "dependencies": [
+        {
+          "path": "GPT_SoVITS/pretrained_models/gsv-v4-pretrained/s2Gv4.pth",
+          "bytes": 769025545,
+          "sha256": "906fe22f48c3e037a389df291d4d32a9414e15dbb8f9628643e83aaced109ea4",
+          "source": "https://huggingface.co/lj1995/GPT-SoVITS/resolve/8f8857563c040d542de108a2c18b0425abd6c9c5/gsv-v4-pretrained/s2Gv4.pth"
+        },
+        {
+          "path": "GPT_SoVITS/pretrained_models/gsv-v4-pretrained/vocoder.pth",
+          "bytes": 57781109,
+          "sha256": "4d611913df7b12d49e8976c944558d2d096816365edfc6c35a9e85b67dd14ed9",
+          "source": "https://huggingface.co/lj1995/GPT-SoVITS/resolve/8f8857563c040d542de108a2c18b0425abd6c9c5/gsv-v4-pretrained/vocoder.pth"
+        }
+      ],
+      "yaml": {
+        "configs/elysia_tts_infer.yaml": "custom:\n  bert_base_path: GPT_SoVITS/pretrained_models/chinese-roberta-wwm-ext-large\n  cnhuhbert_base_path: GPT_SoVITS/pretrained_models/chinese-hubert-base\n  device: cpu\n  is_half: false\n  t2s_weights_path: GPT_weights_v4/elysia-cn-e10.ckpt\n  version: v4\n  vits_weights_path: SoVITS_weights_v4/elysia-cn-e10-lora32.pth\n"
+      },
+      "legacy": true
+    },
+    "role_9368e692e3dcf258b405": {
+      "id": "role_9368e692e3dcf258b405",
+      "key": "unicorn",
+      "game": "碧蓝航线",
+      "name": "独角兽",
+      "version": "v2ProPlus",
+      "source": "https://huggingface.co/Moear/AzurLane-GPT-SoVITS-v2ProPlus/tree/f7bd0f4a0067bea12f456b39b816bb98ed187245",
+      "profiles": {
+        "unicorn": {
+          "label": "独角兽 · 中文合成",
+          "version": "v2ProPlus",
+          "config_yaml": "configs/unicorn_tts_infer.yaml",
+          "ref_audio_path": "assets/unicorn/reference.wav",
+          "prompt_text": "外…怖い…お兄ちゃん…ユニコーンは帰っていいの…？",
+          "prompt_lang": "ja",
+          "text_lang": "zh",
+          "speed_factor": 1,
+          "fragment_interval": 0.32,
+          "top_k": 15,
+          "top_p": 1,
+          "temperature": 0.7,
+          "text_split_method": "cut5"
+        }
+      },
+      "files": [
+        {
+          "kind": "gpt",
+          "target": "GPT_weights_v2ProPlus/azurlane-all-zh-e14.ckpt",
+          "source": {
+            "type": "url",
+            "url": "https://huggingface.co/Moear/AzurLane-GPT-SoVITS-v2ProPlus/resolve/f7bd0f4a0067bea12f456b39b816bb98ed187245/all-characters/s1/azur-lane-all-v2proplus-20261119-e14.ckpt",
+            "bytes": 155313632,
+            "sha256": "5f4d74902cf617b373573fdfe1b59478de837e2ba416274d014f51867042535e"
+          }
+        },
+        {
+          "kind": "sovits",
+          "target": "SoVITS_weights_v2ProPlus/azurlane-all-e8.pth",
+          "source": {
+            "type": "url",
+            "url": "https://huggingface.co/Moear/AzurLane-GPT-SoVITS-v2ProPlus/resolve/f7bd0f4a0067bea12f456b39b816bb98ed187245/all-characters/s2/azur-lane-all-v2proplus-20261119_e8_s12712.pth",
+            "bytes": 172765491,
+            "sha256": "ee91e063dc2f24c8ba461e55453f6cbf1f1faed5e1816e8bdaa5637cd3eb262f"
+          }
+        },
+        {
+          "kind": "reference",
+          "target": "assets/unicorn/reference.wav",
+          "source": {
+            "type": "archive",
+            "archive": {
+              "url": "https://huggingface.co/Moear/AzurLane-GPT-SoVITS-v2ProPlus/resolve/f7bd0f4a0067bea12f456b39b816bb98ed187245/neiroha-all-characters.zip",
+              "bytes": 235885046,
+              "sha256": "d65239cf809ce784cb6a4b88892ef399b5c406814cfc54cad1ed1304c95171e6"
+            },
+            "member": "runtime/voices/al-ship-20603-ja/reference.flac",
+            "ranged": true,
+            "normalize": true
+          }
+        }
+      ],
+      "dependencies": [],
+      "yaml": {
+        "configs/unicorn_tts_infer.yaml": "custom:\n  bert_base_path: GPT_SoVITS/pretrained_models/chinese-roberta-wwm-ext-large\n  cnhuhbert_base_path: GPT_SoVITS/pretrained_models/chinese-hubert-base\n  device: cpu\n  is_half: false\n  t2s_weights_path: GPT_weights_v2ProPlus/azurlane-all-zh-e14.ckpt\n  version: v2ProPlus\n  vits_weights_path: SoVITS_weights_v2ProPlus/azurlane-all-e8.pth\n"
+      },
+      "legacy": true
+    },
+    "role_c47d761d81c83946efd5": {
+      "id": "role_c47d761d81c83946efd5",
+      "key": "cheshire",
+      "game": "碧蓝航线",
+      "name": "柴郡",
+      "version": "v2ProPlus",
+      "source": "https://huggingface.co/Moear/AzurLane-GPT-SoVITS-v2ProPlus/tree/f7bd0f4a0067bea12f456b39b816bb98ed187245",
+      "profiles": {
+        "cheshire": {
+          "label": "柴郡 · 中文合成",
+          "version": "v2ProPlus",
+          "config_yaml": "configs/unicorn_tts_infer.yaml",
+          "ref_audio_path": "assets/cheshire/reference.wav",
+          "prompt_text": "ダンナさま、ロイヤルの子たちで面白い話にゃい？他の陣営の子でもいいよ！教えてー！",
+          "prompt_lang": "ja",
+          "text_lang": "zh",
+          "speed_factor": 1,
+          "fragment_interval": 0.32,
+          "top_k": 15,
+          "top_p": 1,
+          "temperature": 0.7,
+          "text_split_method": "cut5"
+        }
+      },
+      "files": [
+        {
+          "kind": "gpt",
+          "target": "GPT_weights_v2ProPlus/azurlane-all-zh-e14.ckpt",
+          "source": {
+            "type": "url",
+            "url": "https://huggingface.co/Moear/AzurLane-GPT-SoVITS-v2ProPlus/resolve/f7bd0f4a0067bea12f456b39b816bb98ed187245/all-characters/s1/azur-lane-all-v2proplus-20261119-e14.ckpt",
+            "bytes": 155313632,
+            "sha256": "5f4d74902cf617b373573fdfe1b59478de837e2ba416274d014f51867042535e"
+          }
+        },
+        {
+          "kind": "sovits",
+          "target": "SoVITS_weights_v2ProPlus/azurlane-all-e8.pth",
+          "source": {
+            "type": "url",
+            "url": "https://huggingface.co/Moear/AzurLane-GPT-SoVITS-v2ProPlus/resolve/f7bd0f4a0067bea12f456b39b816bb98ed187245/all-characters/s2/azur-lane-all-v2proplus-20261119_e8_s12712.pth",
+            "bytes": 172765491,
+            "sha256": "ee91e063dc2f24c8ba461e55453f6cbf1f1faed5e1816e8bdaa5637cd3eb262f"
+          }
+        },
+        {
+          "kind": "reference",
+          "target": "assets/cheshire/reference.wav",
+          "source": {
+            "type": "archive",
+            "archive": {
+              "url": "https://huggingface.co/Moear/AzurLane-GPT-SoVITS-v2ProPlus/resolve/f7bd0f4a0067bea12f456b39b816bb98ed187245/neiroha-all-characters.zip",
+              "bytes": 235885046,
+              "sha256": "d65239cf809ce784cb6a4b88892ef399b5c406814cfc54cad1ed1304c95171e6"
+            },
+            "member": "runtime/voices/al-ship-29903-ja/reference.flac",
+            "ranged": true,
+            "normalize": true
+          }
+        }
+      ],
+      "dependencies": [],
+      "yaml": {
+        "configs/unicorn_tts_infer.yaml": "custom:\n  bert_base_path: GPT_SoVITS/pretrained_models/chinese-roberta-wwm-ext-large\n  cnhuhbert_base_path: GPT_SoVITS/pretrained_models/chinese-hubert-base\n  device: cpu\n  is_half: false\n  t2s_weights_path: GPT_weights_v2ProPlus/azurlane-all-zh-e14.ckpt\n  version: v2ProPlus\n  vits_weights_path: SoVITS_weights_v2ProPlus/azurlane-all-e8.pth\n"
+      },
+      "legacy": true
+    },
+    "role_90fae6e62e10a4fa065a": {
+      "id": "role_90fae6e62e10a4fa065a",
+      "key": "shinano",
+      "game": "碧蓝航线",
+      "name": "信浓",
+      "version": "v2ProPlus",
+      "source": "https://huggingface.co/Moear/AzurLane-GPT-SoVITS-v2ProPlus/tree/f7bd0f4a0067bea12f456b39b816bb98ed187245",
+      "profiles": {
+        "shinano": {
+          "label": "信浓 · 中文合成",
+          "version": "v2ProPlus",
+          "config_yaml": "configs/unicorn_tts_infer.yaml",
+          "ref_audio_path": "assets/shinano/reference.wav",
+          "prompt_text": "徒労な終わり、なきこと……",
+          "prompt_lang": "ja",
+          "text_lang": "zh",
+          "speed_factor": 1,
+          "fragment_interval": 0.32,
+          "top_k": 15,
+          "top_p": 1,
+          "temperature": 0.7,
+          "text_split_method": "cut5"
+        }
+      },
+      "files": [
+        {
+          "kind": "gpt",
+          "target": "GPT_weights_v2ProPlus/azurlane-all-zh-e14.ckpt",
+          "source": {
+            "type": "url",
+            "url": "https://huggingface.co/Moear/AzurLane-GPT-SoVITS-v2ProPlus/resolve/f7bd0f4a0067bea12f456b39b816bb98ed187245/all-characters/s1/azur-lane-all-v2proplus-20261119-e14.ckpt",
+            "bytes": 155313632,
+            "sha256": "5f4d74902cf617b373573fdfe1b59478de837e2ba416274d014f51867042535e"
+          }
+        },
+        {
+          "kind": "sovits",
+          "target": "SoVITS_weights_v2ProPlus/azurlane-all-e8.pth",
+          "source": {
+            "type": "url",
+            "url": "https://huggingface.co/Moear/AzurLane-GPT-SoVITS-v2ProPlus/resolve/f7bd0f4a0067bea12f456b39b816bb98ed187245/all-characters/s2/azur-lane-all-v2proplus-20261119_e8_s12712.pth",
+            "bytes": 172765491,
+            "sha256": "ee91e063dc2f24c8ba461e55453f6cbf1f1faed5e1816e8bdaa5637cd3eb262f"
+          }
+        },
+        {
+          "kind": "reference",
+          "target": "assets/shinano/reference.wav",
+          "source": {
+            "type": "archive",
+            "archive": {
+              "url": "https://huggingface.co/Moear/AzurLane-GPT-SoVITS-v2ProPlus/resolve/f7bd0f4a0067bea12f456b39b816bb98ed187245/neiroha-all-characters.zip",
+              "bytes": 235885046,
+              "sha256": "d65239cf809ce784cb6a4b88892ef399b5c406814cfc54cad1ed1304c95171e6"
+            },
+            "member": "runtime/voices/al-ship-30708-ja/reference.flac",
+            "ranged": true,
+            "normalize": true
+          }
+        }
+      ],
+      "dependencies": [],
+      "yaml": {
+        "configs/unicorn_tts_infer.yaml": "custom:\n  bert_base_path: GPT_SoVITS/pretrained_models/chinese-roberta-wwm-ext-large\n  cnhuhbert_base_path: GPT_SoVITS/pretrained_models/chinese-hubert-base\n  device: cpu\n  is_half: false\n  t2s_weights_path: GPT_weights_v2ProPlus/azurlane-all-zh-e14.ckpt\n  version: v2ProPlus\n  vits_weights_path: SoVITS_weights_v2ProPlus/azurlane-all-e8.pth\n"
+      },
+      "legacy": true
+    }
+  },
+  "azurlane": {
+    "source": "https://huggingface.co/Moear/AzurLane-GPT-SoVITS-v2ProPlus/tree/f7bd0f4a0067bea12f456b39b816bb98ed187245",
+    "archive": {
+      "url": "https://huggingface.co/Moear/AzurLane-GPT-SoVITS-v2ProPlus/resolve/f7bd0f4a0067bea12f456b39b816bb98ed187245/neiroha-all-characters.zip",
+      "bytes": 235885046,
+      "sha256": "d65239cf809ce784cb6a4b88892ef399b5c406814cfc54cad1ed1304c95171e6"
+    },
+    "files": {
+      "gpt": {
+        "path": "GPT_weights_v2ProPlus/azurlane-all-zh-e14.ckpt",
+        "bytes": 155313632,
+        "sha256": "5f4d74902cf617b373573fdfe1b59478de837e2ba416274d014f51867042535e",
+        "source": "https://huggingface.co/Moear/AzurLane-GPT-SoVITS-v2ProPlus/resolve/f7bd0f4a0067bea12f456b39b816bb98ed187245/all-characters/s1/azur-lane-all-v2proplus-20261119-e14.ckpt",
+        "url": "https://huggingface.co/Moear/AzurLane-GPT-SoVITS-v2ProPlus/resolve/f7bd0f4a0067bea12f456b39b816bb98ed187245/all-characters/s1/azur-lane-all-v2proplus-20261119-e14.ckpt"
+      },
+      "sovits": {
+        "path": "SoVITS_weights_v2ProPlus/azurlane-all-e8.pth",
+        "bytes": 172765491,
+        "sha256": "ee91e063dc2f24c8ba461e55453f6cbf1f1faed5e1816e8bdaa5637cd3eb262f",
+        "source": "https://huggingface.co/Moear/AzurLane-GPT-SoVITS-v2ProPlus/resolve/f7bd0f4a0067bea12f456b39b816bb98ed187245/all-characters/s2/azur-lane-all-v2proplus-20261119_e8_s12712.pth",
+        "url": "https://huggingface.co/Moear/AzurLane-GPT-SoVITS-v2ProPlus/resolve/f7bd0f4a0067bea12f456b39b816bb98ed187245/all-characters/s2/azur-lane-all-v2proplus-20261119_e8_s12712.pth"
+      }
+    }
+  },
+  "extra": {
+    "role_ecb315abe6d19f2aa338": {
+      "id": "role_ecb315abe6d19f2aa338",
+      "key": "voice_ecb315abe6d19f2aa338",
+      "game": "夏日花火",
+      "name": "唐语歌",
+      "version": "v2ProPlus",
+      "source": "https://huggingface.co/shiqianyan/TangYuGe-GPT-SoVITS-v2ProPlus/tree/d78cf598d18350d89996637e3c9f6e16092209fb",
+      "files": [
+        {
+          "kind": "gpt",
+          "target": "GPT_weights_v2ProPlus/voice_ecb315abe6d19f2aa338.ckpt",
+          "source": {
+            "type": "url",
+            "url": "https://huggingface.co/shiqianyan/TangYuGe-GPT-SoVITS-v2ProPlus/resolve/d78cf598d18350d89996637e3c9f6e16092209fb/weights/tangyuge_v2pp_dpo-e10.ckpt",
+            "bytes": 155312850,
+            "sha256": "44b77509b42338dc6bd85d6022fb5e0ec91e0ea484e3420a3a2451598aa1b145",
+            "normalize": false
+          }
+        },
+        {
+          "kind": "sovits",
+          "target": "SoVITS_weights_v2ProPlus/voice_ecb315abe6d19f2aa338.pth",
+          "source": {
+            "type": "url",
+            "url": "https://huggingface.co/shiqianyan/TangYuGe-GPT-SoVITS-v2ProPlus/resolve/d78cf598d18350d89996637e3c9f6e16092209fb/weights/tangyuge_v2pp_e4_s564.pth",
+            "bytes": 172765158,
+            "sha256": "dcb6042184355144dc15d118e88802fd4bdb494bd105da7c72ac42454d322899",
+            "normalize": false
+          }
+        },
+        {
+          "kind": "reference",
+          "target": "assets/model-library/voice_ecb315abe6d19f2aa338/reference.wav",
+          "source": {
+            "type": "url",
+            "url": "https://huggingface.co/shiqianyan/TangYuGe-GPT-SoVITS-v2ProPlus/resolve/d78cf598d18350d89996637e3c9f6e16092209fb/references/soft_daily_script22_L0687.wav",
+            "bytes": 439068,
+            "sha256": "4f26e47e986ab5df9d8976e15a0f200fcbd50f3859485b41b870c357cc696954",
+            "normalize": true
+          }
+        }
+      ],
+      "profiles": {
+        "voice_ecb315abe6d19f2aa338": {
+          "label": "唐语歌 · 中文",
+          "config_yaml": "configs/voice_ecb315abe6d19f2aa338_tts_infer.yaml",
+          "ref_audio_path": "assets/model-library/voice_ecb315abe6d19f2aa338/reference.wav",
+          "prompt_text": "你先随意转转，柜台还有咖啡出售，我先去帮奶奶做最后的准备。",
+          "prompt_lang": "zh",
+          "text_lang": "zh",
+          "version": "v2ProPlus",
+          "speed_factor": 1,
+          "fragment_interval": 0.3,
+          "top_k": 15,
+          "top_p": 1,
+          "temperature": 0.7,
+          "text_split_method": "cut5"
+        }
+      },
+      "yaml": {
+        "configs/voice_ecb315abe6d19f2aa338_tts_infer.yaml": "custom:\n  bert_base_path: GPT_SoVITS/pretrained_models/chinese-roberta-wwm-ext-large\n  cnhuhbert_base_path: GPT_SoVITS/pretrained_models/chinese-hubert-base\n  device: cpu\n  is_half: false\n  t2s_weights_path: GPT_weights_v2ProPlus/voice_ecb315abe6d19f2aa338.ckpt\n  version: v2ProPlus\n  vits_weights_path: SoVITS_weights_v2ProPlus/voice_ecb315abe6d19f2aa338.pth\n"
+      },
+      "dependencies": []
+    },
+    "role_5df0a91ee6c68aac7cc7": {
+      "id": "role_5df0a91ee6c68aac7cc7",
+      "key": "voice_5df0a91ee6c68aac7cc7",
+      "game": "ATRI -My Dear Moments-",
+      "name": "亚托莉（ATRI）",
+      "version": "v1",
+      "source": "https://huggingface.co/2DIPW/ATRI_GPT-SoVITS/tree/85b2af13fe867ec74ca497b0c367d3811a0f849c",
+      "files": [
+        {
+          "kind": "gpt",
+          "target": "GPT_weights_v1/voice_5df0a91ee6c68aac7cc7.ckpt",
+          "source": {
+            "type": "url",
+            "url": "https://huggingface.co/2DIPW/ATRI_GPT-SoVITS/resolve/85b2af13fe867ec74ca497b0c367d3811a0f849c/atri-e10.ckpt",
+            "bytes": 155087613,
+            "sha256": "def59c3ab387e2c184b051c944760c7a0ca5b4b18fcbf249ebcd7db52b37cf77",
+            "normalize": false
+          }
+        },
+        {
+          "kind": "sovits",
+          "target": "SoVITS_weights_v1/voice_5df0a91ee6c68aac7cc7.pth",
+          "source": {
+            "type": "url",
+            "url": "https://huggingface.co/2DIPW/ATRI_GPT-SoVITS/resolve/85b2af13fe867ec74ca497b0c367d3811a0f849c/atri_e25_s5250.pth",
+            "bytes": 84932551,
+            "sha256": "317642ed2f25fb6160def963af4360cea42bf93f6637c1b972cac62aee610fdc",
+            "normalize": false
+          }
+        },
+        {
+          "kind": "reference",
+          "target": "assets/model-library/voice_5df0a91ee6c68aac7cc7/reference.wav",
+          "source": {
+            "type": "url",
+            "url": "https://huggingface.co/2DIPW/ATRI_GPT-SoVITS/resolve/85b2af13fe867ec74ca497b0c367d3811a0f849c/%E3%81%93%E3%81%93%E3%81%AF%E3%81%A7%E3%81%99%E3%81%AD%E3%80%81%E3%81%93%E3%81%86%E3%82%84%E3%81%A3%E3%81%A6%E8%A7%A3%E3%81%8F%E3%82%93%E3%81%A7%E3%81%99%E3%80%82%E3%81%84%E3%81%84%E3%81%A7%E3%81%99%E3%81%8B.wav",
+            "bytes": 460528,
+            "sha256": "d1f25e6a05d4ed7d0e4264b73d17d1062d2255df47107e997470454b40741275",
+            "normalize": true
+          }
+        }
+      ],
+      "profiles": {
+        "voice_5df0a91ee6c68aac7cc7": {
+          "label": "亚托莉（ATRI） · 日语",
+          "config_yaml": "configs/voice_5df0a91ee6c68aac7cc7_tts_infer.yaml",
+          "ref_audio_path": "assets/model-library/voice_5df0a91ee6c68aac7cc7/reference.wav",
+          "prompt_text": "ここはですね、こうやって解くんです。いいですか",
+          "prompt_lang": "ja",
+          "text_lang": "zh",
+          "version": "v1",
+          "speed_factor": 1,
+          "fragment_interval": 0.3,
+          "top_k": 15,
+          "top_p": 1,
+          "temperature": 0.7,
+          "text_split_method": "cut5"
+        }
+      },
+      "yaml": {
+        "configs/voice_5df0a91ee6c68aac7cc7_tts_infer.yaml": "custom:\n  bert_base_path: GPT_SoVITS/pretrained_models/chinese-roberta-wwm-ext-large\n  cnhuhbert_base_path: GPT_SoVITS/pretrained_models/chinese-hubert-base\n  device: cpu\n  is_half: false\n  t2s_weights_path: GPT_weights_v1/voice_5df0a91ee6c68aac7cc7.ckpt\n  version: v1\n  vits_weights_path: SoVITS_weights_v1/voice_5df0a91ee6c68aac7cc7.pth\n"
+      },
+      "dependencies": []
+    },
+    "role_26113d8b394cec68ebe3": {
+      "id": "role_26113d8b394cec68ebe3",
+      "key": "voice_26113d8b394cec68ebe3",
+      "game": "BanG Dream! 少女乐团派对",
+      "name": "山吹沙绫",
+      "version": "v2ProPlus",
+      "source": "https://modelscope.cn/models/HELPMEEADICE/GPT-SoVITS-BanG-Dream-PPP/resolve/a9446647c97b17fe47e7ec1e9184199882fd702c/Saaya.7z",
+      "files": [
+        {
+          "kind": "gpt",
+          "target": "GPT_weights_v2ProPlus/voice_26113d8b394cec68ebe3.ckpt",
+          "source": {
+            "type": "archive",
+            "archive": {
+              "url": "https://modelscope.cn/models/HELPMEEADICE/GPT-SoVITS-BanG-Dream-PPP/resolve/a9446647c97b17fe47e7ec1e9184199882fd702c/Saaya.7z",
+              "bytes": 295672376,
+              "sha256": "be14686a5650236e4c87e82f66aaa8fcbd9dcc6b4fc50e27cdae884e2b553307"
+            },
+            "member": "GPT_weights_v2ProPlus/Saaya-e15.ckpt",
+            "bytes": 155312594,
+            "normalize": false
+          }
+        },
+        {
+          "kind": "sovits",
+          "target": "SoVITS_weights_v2ProPlus/voice_26113d8b394cec68ebe3.pth",
+          "source": {
+            "type": "archive",
+            "archive": {
+              "url": "https://modelscope.cn/models/HELPMEEADICE/GPT-SoVITS-BanG-Dream-PPP/resolve/a9446647c97b17fe47e7ec1e9184199882fd702c/Saaya.7z",
+              "bytes": 295672376,
+              "sha256": "be14686a5650236e4c87e82f66aaa8fcbd9dcc6b4fc50e27cdae884e2b553307"
+            },
+            "member": "SoVITS_weights_v2ProPlus/Saaya_e8_s1080.pth",
+            "bytes": 172764966,
+            "normalize": false
+          }
+        },
+        {
+          "kind": "reference",
+          "target": "assets/model-library/voice_26113d8b394cec68ebe3/reference.wav",
+          "source": {
+            "type": "archive",
+            "archive": {
+              "url": "https://modelscope.cn/models/HELPMEEADICE/GPT-SoVITS-BanG-Dream-PPP/resolve/a9446647c97b17fe47e7ec1e9184199882fd702c/Saaya.7z",
+              "bytes": 295672376,
+              "sha256": "be14686a5650236e4c87e82f66aaa8fcbd9dcc6b4fc50e27cdae884e2b553307"
+            },
+            "member": "Saaya確かに。毎年盛り上がってたのにね.mp3",
+            "bytes": 39852,
+            "normalize": true
+          }
+        }
+      ],
+      "profiles": {
+        "voice_26113d8b394cec68ebe3": {
+          "label": "山吹沙绫 · 日语",
+          "config_yaml": "configs/voice_26113d8b394cec68ebe3_tts_infer.yaml",
+          "ref_audio_path": "assets/model-library/voice_26113d8b394cec68ebe3/reference.wav",
+          "prompt_text": "確かに。毎年盛り上がってたのにね",
+          "prompt_lang": "ja",
+          "text_lang": "zh",
+          "version": "v2ProPlus",
+          "speed_factor": 1,
+          "fragment_interval": 0.3,
+          "top_k": 15,
+          "top_p": 1,
+          "temperature": 0.7,
+          "text_split_method": "cut5"
+        }
+      },
+      "yaml": {
+        "configs/voice_26113d8b394cec68ebe3_tts_infer.yaml": "custom:\n  bert_base_path: GPT_SoVITS/pretrained_models/chinese-roberta-wwm-ext-large\n  cnhuhbert_base_path: GPT_SoVITS/pretrained_models/chinese-hubert-base\n  device: cpu\n  is_half: false\n  t2s_weights_path: GPT_weights_v2ProPlus/voice_26113d8b394cec68ebe3.ckpt\n  version: v2ProPlus\n  vits_weights_path: SoVITS_weights_v2ProPlus/voice_26113d8b394cec68ebe3.pth\n"
+      },
+      "dependencies": []
+    },
+    "role_74db57d1b22d108e60c8": {
+      "id": "role_74db57d1b22d108e60c8",
+      "key": "voice_74db57d1b22d108e60c8",
+      "game": "BanG Dream! 少女乐团派对",
+      "name": "市谷有咲",
+      "version": "v2ProPlus",
+      "source": "https://modelscope.cn/models/HELPMEEADICE/GPT-SoVITS-BanG-Dream-PPP/resolve/a9446647c97b17fe47e7ec1e9184199882fd702c/Arisa.7z",
+      "files": [
+        {
+          "kind": "gpt",
+          "target": "GPT_weights_v2ProPlus/voice_74db57d1b22d108e60c8.ckpt",
+          "source": {
+            "type": "archive",
+            "archive": {
+              "url": "https://modelscope.cn/models/HELPMEEADICE/GPT-SoVITS-BanG-Dream-PPP/resolve/a9446647c97b17fe47e7ec1e9184199882fd702c/Arisa.7z",
+              "bytes": 295703810,
+              "sha256": "49bb2d9745dd58be57a7c7136015a803abf4ea290a720d44be0d7194d59ff788"
+            },
+            "member": "GPT_weights_v2ProPlus/Arisa-e15.ckpt",
+            "bytes": 155312594,
+            "normalize": false
+          }
+        },
+        {
+          "kind": "sovits",
+          "target": "SoVITS_weights_v2ProPlus/voice_74db57d1b22d108e60c8.pth",
+          "source": {
+            "type": "archive",
+            "archive": {
+              "url": "https://modelscope.cn/models/HELPMEEADICE/GPT-SoVITS-BanG-Dream-PPP/resolve/a9446647c97b17fe47e7ec1e9184199882fd702c/Arisa.7z",
+              "bytes": 295703810,
+              "sha256": "49bb2d9745dd58be57a7c7136015a803abf4ea290a720d44be0d7194d59ff788"
+            },
+            "member": "SoVITS_weights_v2ProPlus/Arisa_e8_s1576.pth",
+            "bytes": 172764966,
+            "normalize": false
+          }
+        },
+        {
+          "kind": "reference",
+          "target": "assets/model-library/voice_74db57d1b22d108e60c8/reference.wav",
+          "source": {
+            "type": "archive",
+            "archive": {
+              "url": "https://modelscope.cn/models/HELPMEEADICE/GPT-SoVITS-BanG-Dream-PPP/resolve/a9446647c97b17fe47e7ec1e9184199882fd702c/Arisa.7z",
+              "bytes": 295703810,
+              "sha256": "49bb2d9745dd58be57a7c7136015a803abf4ea290a720d44be0d7194d59ff788"
+            },
+            "member": "Arisaほっとけ。どうせお祭りのこと考えてるんだろ。ちゃんと練習集中しないなら、私やめるぞ.mp3",
+            "bytes": 76032,
+            "normalize": true
+          }
+        }
+      ],
+      "profiles": {
+        "voice_74db57d1b22d108e60c8": {
+          "label": "市谷有咲 · 日语",
+          "config_yaml": "configs/voice_74db57d1b22d108e60c8_tts_infer.yaml",
+          "ref_audio_path": "assets/model-library/voice_74db57d1b22d108e60c8/reference.wav",
+          "prompt_text": "ほっとけ。どうせお祭りのこと考えてるんだろ。ちゃんと練習集中しないなら、私やめるぞ",
+          "prompt_lang": "ja",
+          "text_lang": "zh",
+          "version": "v2ProPlus",
+          "speed_factor": 1,
+          "fragment_interval": 0.3,
+          "top_k": 15,
+          "top_p": 1,
+          "temperature": 0.7,
+          "text_split_method": "cut5"
+        }
+      },
+      "yaml": {
+        "configs/voice_74db57d1b22d108e60c8_tts_infer.yaml": "custom:\n  bert_base_path: GPT_SoVITS/pretrained_models/chinese-roberta-wwm-ext-large\n  cnhuhbert_base_path: GPT_SoVITS/pretrained_models/chinese-hubert-base\n  device: cpu\n  is_half: false\n  t2s_weights_path: GPT_weights_v2ProPlus/voice_74db57d1b22d108e60c8.ckpt\n  version: v2ProPlus\n  vits_weights_path: SoVITS_weights_v2ProPlus/voice_74db57d1b22d108e60c8.pth\n"
+      },
+      "dependencies": []
+    },
+    "role_b0b19dbc4382269bfe4b": {
+      "id": "role_b0b19dbc4382269bfe4b",
+      "key": "voice_b0b19dbc4382269bfe4b",
+      "game": "BanG Dream! 少女乐团派对",
+      "name": "户山香澄",
+      "version": "v2ProPlus",
+      "source": "https://modelscope.cn/models/HELPMEEADICE/GPT-SoVITS-BanG-Dream-PPP/resolve/a9446647c97b17fe47e7ec1e9184199882fd702c/Kasumi.7z",
+      "files": [
+        {
+          "kind": "gpt",
+          "target": "GPT_weights_v2ProPlus/voice_b0b19dbc4382269bfe4b.ckpt",
+          "source": {
+            "type": "archive",
+            "archive": {
+              "url": "https://modelscope.cn/models/HELPMEEADICE/GPT-SoVITS-BanG-Dream-PPP/resolve/a9446647c97b17fe47e7ec1e9184199882fd702c/Kasumi.7z",
+              "bytes": 295888791,
+              "sha256": "6f4551579adcaeb1a6b94af1c5ee382948194f84c7602a07b2827106e36cbf36"
+            },
+            "member": "GPT_weights_v2ProPlus/kasumi-e25.ckpt",
+            "bytes": 155312893,
+            "normalize": false
+          }
+        },
+        {
+          "kind": "sovits",
+          "target": "SoVITS_weights_v2ProPlus/voice_b0b19dbc4382269bfe4b.pth",
+          "source": {
+            "type": "archive",
+            "archive": {
+              "url": "https://modelscope.cn/models/HELPMEEADICE/GPT-SoVITS-BanG-Dream-PPP/resolve/a9446647c97b17fe47e7ec1e9184199882fd702c/Kasumi.7z",
+              "bytes": 295888791,
+              "sha256": "6f4551579adcaeb1a6b94af1c5ee382948194f84c7602a07b2827106e36cbf36"
+            },
+            "member": "SoVITS_weights_v2ProPlus/kasumi_e24_s6192.pth",
+            "bytes": 172764966,
+            "normalize": false
+          }
+        },
+        {
+          "kind": "reference",
+          "target": "assets/model-library/voice_b0b19dbc4382269bfe4b/reference.wav",
+          "source": {
+            "type": "archive",
+            "archive": {
+              "url": "https://modelscope.cn/models/HELPMEEADICE/GPT-SoVITS-BanG-Dream-PPP/resolve/a9446647c97b17fe47e7ec1e9184199882fd702c/Kasumi.7z",
+              "bytes": 295888791,
+              "sha256": "6f4551579adcaeb1a6b94af1c5ee382948194f84c7602a07b2827106e36cbf36"
+            },
+            "member": "Kasumiそういえば私、余計なことばっかり考えちゃって、みんなの音ちゃんと聴いてなかったもん！それがきっとおたえに伝わっちゃったんだよ！.mp3",
+            "bytes": 94572,
+            "normalize": true
+          }
+        }
+      ],
+      "profiles": {
+        "voice_b0b19dbc4382269bfe4b": {
+          "label": "户山香澄 · 日语",
+          "config_yaml": "configs/voice_b0b19dbc4382269bfe4b_tts_infer.yaml",
+          "ref_audio_path": "assets/model-library/voice_b0b19dbc4382269bfe4b/reference.wav",
+          "prompt_text": "そういえば私、余計なことばっかり考えちゃって、みんなの音ちゃんと聴いてなかったもん！それがきっとおたえに伝わっちゃったんだよ！",
+          "prompt_lang": "ja",
+          "text_lang": "zh",
+          "version": "v2ProPlus",
+          "speed_factor": 1,
+          "fragment_interval": 0.3,
+          "top_k": 15,
+          "top_p": 1,
+          "temperature": 0.7,
+          "text_split_method": "cut5"
+        }
+      },
+      "yaml": {
+        "configs/voice_b0b19dbc4382269bfe4b_tts_infer.yaml": "custom:\n  bert_base_path: GPT_SoVITS/pretrained_models/chinese-roberta-wwm-ext-large\n  cnhuhbert_base_path: GPT_SoVITS/pretrained_models/chinese-hubert-base\n  device: cpu\n  is_half: false\n  t2s_weights_path: GPT_weights_v2ProPlus/voice_b0b19dbc4382269bfe4b.ckpt\n  version: v2ProPlus\n  vits_weights_path: SoVITS_weights_v2ProPlus/voice_b0b19dbc4382269bfe4b.pth\n"
+      },
+      "dependencies": []
+    },
+    "role_dfdd7d3dc15dc0b63212": {
+      "id": "role_dfdd7d3dc15dc0b63212",
+      "key": "voice_dfdd7d3dc15dc0b63212",
+      "game": "BanG Dream! 少女乐团派对",
+      "name": "牛込里美",
+      "version": "v2ProPlus",
+      "source": "https://modelscope.cn/models/HELPMEEADICE/GPT-SoVITS-BanG-Dream-PPP/resolve/a9446647c97b17fe47e7ec1e9184199882fd702c/Rimi.7z",
+      "files": [
+        {
+          "kind": "gpt",
+          "target": "GPT_weights_v2ProPlus/voice_dfdd7d3dc15dc0b63212.ckpt",
+          "source": {
+            "type": "archive",
+            "archive": {
+              "url": "https://modelscope.cn/models/HELPMEEADICE/GPT-SoVITS-BanG-Dream-PPP/resolve/a9446647c97b17fe47e7ec1e9184199882fd702c/Rimi.7z",
+              "bytes": 295674152,
+              "sha256": "25ec73b38ded9e73cd74f9b647bb70aa708177295283e56e45167cbe38a5066b"
+            },
+            "member": "GPT_weights_v2ProPlus/Rimi-e15.ckpt",
+            "bytes": 155312594,
+            "normalize": false
+          }
+        },
+        {
+          "kind": "sovits",
+          "target": "SoVITS_weights_v2ProPlus/voice_dfdd7d3dc15dc0b63212.pth",
+          "source": {
+            "type": "archive",
+            "archive": {
+              "url": "https://modelscope.cn/models/HELPMEEADICE/GPT-SoVITS-BanG-Dream-PPP/resolve/a9446647c97b17fe47e7ec1e9184199882fd702c/Rimi.7z",
+              "bytes": 295674152,
+              "sha256": "25ec73b38ded9e73cd74f9b647bb70aa708177295283e56e45167cbe38a5066b"
+            },
+            "member": "SoVITS_weights_v2ProPlus/Rimi_e8_s968.pth",
+            "bytes": 172764966,
+            "normalize": false
+          }
+        },
+        {
+          "kind": "reference",
+          "target": "assets/model-library/voice_dfdd7d3dc15dc0b63212/reference.wav",
+          "source": {
+            "type": "archive",
+            "archive": {
+              "url": "https://modelscope.cn/models/HELPMEEADICE/GPT-SoVITS-BanG-Dream-PPP/resolve/a9446647c97b17fe47e7ec1e9184199882fd702c/Rimi.7z",
+              "bytes": 295674152,
+              "sha256": "25ec73b38ded9e73cd74f9b647bb70aa708177295283e56e45167cbe38a5066b"
+            },
+            "member": "Rimiポピパも、はじめは香澄ちゃんの思いつきだったもんね.mp3",
+            "bytes": 42912,
+            "normalize": true
+          }
+        }
+      ],
+      "profiles": {
+        "voice_dfdd7d3dc15dc0b63212": {
+          "label": "牛込里美 · 日语",
+          "config_yaml": "configs/voice_dfdd7d3dc15dc0b63212_tts_infer.yaml",
+          "ref_audio_path": "assets/model-library/voice_dfdd7d3dc15dc0b63212/reference.wav",
+          "prompt_text": "ポピパも、はじめは香澄ちゃんの思いつきだったもんね",
+          "prompt_lang": "ja",
+          "text_lang": "zh",
+          "version": "v2ProPlus",
+          "speed_factor": 1,
+          "fragment_interval": 0.3,
+          "top_k": 15,
+          "top_p": 1,
+          "temperature": 0.7,
+          "text_split_method": "cut5"
+        }
+      },
+      "yaml": {
+        "configs/voice_dfdd7d3dc15dc0b63212_tts_infer.yaml": "custom:\n  bert_base_path: GPT_SoVITS/pretrained_models/chinese-roberta-wwm-ext-large\n  cnhuhbert_base_path: GPT_SoVITS/pretrained_models/chinese-hubert-base\n  device: cpu\n  is_half: false\n  t2s_weights_path: GPT_weights_v2ProPlus/voice_dfdd7d3dc15dc0b63212.ckpt\n  version: v2ProPlus\n  vits_weights_path: SoVITS_weights_v2ProPlus/voice_dfdd7d3dc15dc0b63212.pth\n"
+      },
+      "dependencies": []
+    },
+    "role_f7bf3d7efb9c3c95889f": {
+      "id": "role_f7bf3d7efb9c3c95889f",
+      "key": "voice_f7bf3d7efb9c3c95889f",
+      "game": "BanG Dream! 少女乐团派对",
+      "name": "花园多惠",
+      "version": "v2ProPlus",
+      "source": "https://modelscope.cn/models/HELPMEEADICE/GPT-SoVITS-BanG-Dream-PPP/resolve/a9446647c97b17fe47e7ec1e9184199882fd702c/Tae.7z",
+      "files": [
+        {
+          "kind": "gpt",
+          "target": "GPT_weights_v2ProPlus/voice_f7bf3d7efb9c3c95889f.ckpt",
+          "source": {
+            "type": "archive",
+            "archive": {
+              "url": "https://modelscope.cn/models/HELPMEEADICE/GPT-SoVITS-BanG-Dream-PPP/resolve/a9446647c97b17fe47e7ec1e9184199882fd702c/Tae.7z",
+              "bytes": 295703531,
+              "sha256": "c2614396e030261bce97c4f2ed3767be10de6f2b3ab4dcbd611f10e4856b5828"
+            },
+            "member": "GPT_weights_v2ProPlus/Tae-e15.ckpt",
+            "bytes": 155312594,
+            "normalize": false
+          }
+        },
+        {
+          "kind": "sovits",
+          "target": "SoVITS_weights_v2ProPlus/voice_f7bf3d7efb9c3c95889f.pth",
+          "source": {
+            "type": "archive",
+            "archive": {
+              "url": "https://modelscope.cn/models/HELPMEEADICE/GPT-SoVITS-BanG-Dream-PPP/resolve/a9446647c97b17fe47e7ec1e9184199882fd702c/Tae.7z",
+              "bytes": 295703531,
+              "sha256": "c2614396e030261bce97c4f2ed3767be10de6f2b3ab4dcbd611f10e4856b5828"
+            },
+            "member": "SoVITS_weights_v2ProPlus/Tae_e8_s976.pth",
+            "bytes": 172764966,
+            "normalize": false
+          }
+        },
+        {
+          "kind": "reference",
+          "target": "assets/model-library/voice_f7bf3d7efb9c3c95889f/reference.wav",
+          "source": {
+            "type": "archive",
+            "archive": {
+              "url": "https://modelscope.cn/models/HELPMEEADICE/GPT-SoVITS-BanG-Dream-PPP/resolve/a9446647c97b17fe47e7ec1e9184199882fd702c/Tae.7z",
+              "bytes": 295703531,
+              "sha256": "c2614396e030261bce97c4f2ed3767be10de6f2b3ab4dcbd611f10e4856b5828"
+            },
+            "member": "Tae私は、ちょっとはしってる香澄の演奏も、好きだけど。わくわくする気持ち、伝わってくるから.mp3",
+            "bytes": 75168,
+            "normalize": true
+          }
+        }
+      ],
+      "profiles": {
+        "voice_f7bf3d7efb9c3c95889f": {
+          "label": "花园多惠 · 日语",
+          "config_yaml": "configs/voice_f7bf3d7efb9c3c95889f_tts_infer.yaml",
+          "ref_audio_path": "assets/model-library/voice_f7bf3d7efb9c3c95889f/reference.wav",
+          "prompt_text": "私は、ちょっとはしってる香澄の演奏も、好きだけど。わくわくする気持ち、伝わってくるから",
+          "prompt_lang": "ja",
+          "text_lang": "zh",
+          "version": "v2ProPlus",
+          "speed_factor": 1,
+          "fragment_interval": 0.3,
+          "top_k": 15,
+          "top_p": 1,
+          "temperature": 0.7,
+          "text_split_method": "cut5"
+        }
+      },
+      "yaml": {
+        "configs/voice_f7bf3d7efb9c3c95889f_tts_infer.yaml": "custom:\n  bert_base_path: GPT_SoVITS/pretrained_models/chinese-roberta-wwm-ext-large\n  cnhuhbert_base_path: GPT_SoVITS/pretrained_models/chinese-hubert-base\n  device: cpu\n  is_half: false\n  t2s_weights_path: GPT_weights_v2ProPlus/voice_f7bf3d7efb9c3c95889f.ckpt\n  version: v2ProPlus\n  vits_weights_path: SoVITS_weights_v2ProPlus/voice_f7bf3d7efb9c3c95889f.pth\n"
+      },
+      "dependencies": []
+    }
+  }
+}

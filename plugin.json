@@ -1,0 +1,7 @@
+{
+  "name": "voice-companion",
+  "displayName": "语音伴侣",
+  "description": "面向 Windows 的本地 GPT-SoVITS 语音伴侣，支持会话回复朗读、播放控制、角色模型管理与个人声音快速克隆。",
+  "version": "1.8.1",
+  "logo": "assets/logo.png"
+}

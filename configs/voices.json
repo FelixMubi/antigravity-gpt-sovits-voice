@@ -1,0 +1,9 @@
+{
+  "default_voice": "",
+  "gpt_sovits_root": "",
+  "gpt_sovits_runtime": "",
+  "model_catalog": "assets/voice-companion-catalog.json",
+  "api_host": "127.0.0.1",
+  "api_port": 9880,
+  "voices": {}
+}

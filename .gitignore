@@ -1,0 +1,16 @@
+.runtime/
+.backups/
+bin/
+downloads/
+node_modules/
+__pycache__/
+*.pyc
+*.ckpt
+*.pth
+*.pt
+*.onnx
+*.safetensors
+*.wav
+*.mp3
+*.flac
+sidecars/voice_panel/companion-path.json

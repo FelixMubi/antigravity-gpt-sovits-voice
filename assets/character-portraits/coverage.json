@@ -1,0 +1,1320 @@
+{
+  "roles": 2275,
+  "cached": 2056,
+  "missing": [
+    {
+      "id": "role_0939ff7236f8e26f0b5c",
+      "name": "「卡布斯」",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_cd8d7f5c0e8681ec9dfa",
+      "name": "「白老先生」",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_5f5885e8915ecb1c6f14",
+      "name": "一平",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_b52e8cd52af1a7087141",
+      "name": "丹吉尔",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_16e881addaeb2df791bb",
+      "name": "久吕由命",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_6372b158cc0262beae05",
+      "name": "伊利亚斯",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_03d3697e460e08cb668e",
+      "name": "元太",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_d2ee1b2ecae133a25609",
+      "name": "克列门特",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_dcb3c7c538979177b9b6",
+      "name": "克罗索",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_726b724bf8c29166b24a",
+      "name": "克雷薇",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_05dd08c628a1ca37048a",
+      "name": "加藤洋平",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_9b671404dfd09d9f0868",
+      "name": "努乌",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_296dbff6ab9907e65ff6",
+      "name": "劳维克",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_56f80b53c1d7f08e92da",
+      "name": "博易",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_0f49f8176f89d0723c6c",
+      "name": "卡乌鲁",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_04522a357d76c65caa16",
+      "name": "卡佩",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_2b7fea2e5ae09fb9065c",
+      "name": "卡利贝尔",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_96d3ef0bd73d568aed05",
+      "name": "卡嘉",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_cf3b4cc2bb8b6fd0fdd4",
+      "name": "卡莉娜",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_52f07ceef26172936767",
+      "name": "卡莉露",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_e71d4c2bcae30dbc9398",
+      "name": "古山",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_1e116b28a24b70fa1c6d",
+      "name": "叶德",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_df325a67125bf3f93a61",
+      "name": "哲平",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_4aaf0b60cc91ab6912da",
+      "name": "嘉玛",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_084c1b16b55869b470b5",
+      "name": "嘉良",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_00ed99394df190e150c0",
+      "name": "回声海螺",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_eb6bc36fd722f356c693",
+      "name": "埃勒曼",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_be4ef86d8ddbc2ccc9ba",
+      "name": "埃尔欣根",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_dfbc8434d6599d0e326c",
+      "name": "埃德",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_cc0cec9381d5c1c52dd1",
+      "name": "塔杰·拉德卡尼",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_9e011d2f045d3cafcd84",
+      "name": "塞萨尔的日记",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_1e4d8aa2a544a911559c",
+      "name": "夏妮",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_3f71a762985e5d7edc3b",
+      "name": "夜神",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_ede8ab309688f17b44ed",
+      "name": "大慈树王",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_f5062a6bfe5af6655b23",
+      "name": "大肉丸",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_30c6b72e4433eb817ee6",
+      "name": "奥比奇",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_a91700be039b011abd88",
+      "name": "妮赫佳",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_2ee0734e9103c825f898",
+      "name": "娜德瓦",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_733e29109126c35daf30",
+      "name": "安西",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_675af55789cdc6ad9491",
+      "name": "宛烟",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_8c15841ccdfaaea8114a",
+      "name": "小野寺",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_b950a359ca05c1738631",
+      "name": "尤苏波夫",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_2789fd1ff51824e2ecd0",
+      "name": "巫女",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_1fecf538603c4ff25a33",
+      "name": "巴达维",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_d36bfd489afffb77a6ba",
+      "name": "席尔万",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_ef967204b391aae08124",
+      "name": "式大将",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_227feec55cc36640708a",
+      "name": "弗洛朗",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_215fc933e9bed8666909",
+      "name": "弗洛莱恩",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_44fb01fa95d15d4647af",
+      "name": "恕筠",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_6baee827e66d1f3d4ca1",
+      "name": "恶龙",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_969af14f1edccd741ccb",
+      "name": "悦",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_f18922126069fa2665da",
+      "name": "拉伊德",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_3bbb5aa38183e8edaf6c",
+      "name": "拉齐",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_9ef4dc1f25550d073c63",
+      "name": "掇星攫辰天君",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_e57243bbedd7faae69cf",
+      "name": "探长",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_31890c9fb2df4ace068e",
+      "name": "斯嘉莉",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_4b15a616409be7935771",
+      "name": "旁白",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_a09bae974b1d5d42e51a",
+      "name": "昆钧",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_c9c3da8ad392bf817beb",
+      "name": "有乐斋",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_17ab0a666bce4c22b31f",
+      "name": "望雅",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_1aef095d87137a6ac12f",
+      "name": "杜吉耶",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_4192f5363c44fda09910",
+      "name": "松浦",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_0ee0aa2cefaeb5b1ece2",
+      "name": "江村中弥",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_cb8a55621eec9d016563",
+      "name": "沙扎曼",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_16494610a4cc189c0326",
+      "name": "波波拉诺",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_3a39767c0d98104025f3",
+      "name": "波洛",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_be2e001ed603d5060072",
+      "name": "波顿",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_38b59389274499dfd579",
+      "name": "泽田",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_fd467b82405e049679b7",
+      "name": "洛伦佐",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_d35a319b855dbfe6ddbf",
+      "name": "浮游水蕈兽·元素生命",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_374b98772b7a19dbafe5",
+      "name": "深渊法师",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_e809211866710f5803f2",
+      "name": "特帕尔",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_2e8333129b98e3b33dd0",
+      "name": "特拉佐莉",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_d68d23614dcd62dadec7",
+      "name": "特立尼达",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_d0bc158a0c1bdf4c49da",
+      "name": "玛塞勒",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_66134a0aac918fb9d732",
+      "name": "知易",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_7a2a5012c5b3ca650326",
+      "name": "科尔特",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_1b42a5eddd383a7a3619",
+      "name": "科林斯",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_537928dc998d13b042db",
+      "name": "穆尔科",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_0fae14191ff38b9991b6",
+      "name": "纳比尔",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_e2a4efaa2b1274998a53",
+      "name": "维兰德",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_1310e2274487fd82d9bd",
+      "name": "维奇琳",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_e35da4ce2a33694ea7b3",
+      "name": "羽生田千鹤",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_fc6c20f566e1cd1b8cea",
+      "name": "老孟",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_3be6028c1149c9513849",
+      "name": "老戴",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_b17cfd971517dd86c129",
+      "name": "胡妮",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_d2e1a08eb418f7f7e433",
+      "name": "舍利夫",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_b26754e60c579c8dfa6c",
+      "name": "舒伯特",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_8bde03b08a899e7736aa",
+      "name": "艾列尔",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_98b17931eb3c274b76cb",
+      "name": "艾德加",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_654c1194dcdf09090274",
+      "name": "艾文",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_b796938e456c44f81ad8",
+      "name": "芙卡洛斯",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_93882eace39faf52e92a",
+      "name": "芷巧",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_9b0c6242092aaccf6c04",
+      "name": "莫嘉娜",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_af2c3ef43e004cfade81",
+      "name": "莫塞伊思",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_91a7eac47de86389f5cf",
+      "name": "莱斯格",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_27751ce78f2d3918d943",
+      "name": "莱昂",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_9fc6a4054aa21b5e8c42",
+      "name": "萨齐因",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_ec43d338fab74eafa775",
+      "name": "葵可",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_8a85d71ce1ccdcf65f27",
+      "name": "蒂亚戈",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_263beb34012da5830a89",
+      "name": "蒙吕松",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_96191e46ecb15f02d70c",
+      "name": "薇涅尔",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_b617afd29c41ce1a0d0a",
+      "name": "西拉杰",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_ea1c19adf580ff185df2",
+      "name": "诗筠",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_e8f1da161c5d80cfd25e",
+      "name": "迈勒斯",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_2e69d06e0655dabaf988",
+      "name": "远黛",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_3e0eb1167838db22cd41",
+      "name": "迪尔菲",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_d3bd4e2ddcbf34f64205",
+      "name": "阿伽娅",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_436e0907e4d6067322e5",
+      "name": "阿娜耶",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_74e565df254ab0f7155e",
+      "name": "阿守",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_5e8fd6c96559969ec37a",
+      "name": "阿尔卡米",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_d3e4b33c5547050a2abf",
+      "name": "阿尔帕",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_939a66a343c0c8e3de3d",
+      "name": "阿巴图伊",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_be972150bae6a1343ed9",
+      "name": "阿扎尔",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_8fe2eb20dec6b47b7d14",
+      "name": "阿托莎",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_5730e39d59b702cc5d42",
+      "name": "阿晃",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_7d1d6b28c6515ffdede4",
+      "name": "阿洛瓦",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_371083235f121710d721",
+      "name": "阿祇",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_f43b954538b8f460785c",
+      "name": "陆行岩本真蕈·元素生命",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_56f919416bc70e7bd2af",
+      "name": "马姆杜",
+      "game": "原神",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_a778fa8e3b89ab403c89",
+      "name": "「蕉授」",
+      "game": "崩坏：星穹铁道",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_381dd3bc6cfcf45bcab0",
+      "name": "万维克",
+      "game": "崩坏：星穹铁道",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_584e2832940bc54a8118",
+      "name": "克拉特鲁斯",
+      "game": "崩坏：星穹铁道",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_dc72f88aa05f369b6f65",
+      "name": "凯妮斯",
+      "game": "崩坏：星穹铁道",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_0bc7b4ede33f52dea780",
+      "name": "半夏",
+      "game": "崩坏：星穹铁道",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_028f7d99d908ce059159",
+      "name": "卡厄斯兰那",
+      "game": "崩坏：星穹铁道",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_6f777ffadd70361afb9c",
+      "name": "卡吕普索",
+      "game": "崩坏：星穹铁道",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_337c1e3032f6b128c788",
+      "name": "可可利亚",
+      "game": "崩坏：星穹铁道",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_2cfec801021a0d5889b4",
+      "name": "叽米（远程偃偶）",
+      "game": "崩坏：星穹铁道",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_2d9cc1586e701b39670a",
+      "name": "呼雷",
+      "game": "崩坏：星穹铁道",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_5796e0c4a2bba88b4896",
+      "name": "哈托努斯",
+      "game": "崩坏：星穹铁道",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_b2cc70306d880533d255",
+      "name": "女性智械族",
+      "game": "崩坏：星穹铁道",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_0ca853ac2b8aac98feea",
+      "name": "格奈乌斯",
+      "game": "崩坏：星穹铁道",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_af59dc73fdae9dfe2b55",
+      "name": "欧洛尼斯",
+      "game": "崩坏：星穹铁道",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_2861ccf082d51acc24f2",
+      "name": "温柔的母亲",
+      "game": "崩坏：星穹铁道",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_fed0cce7e940a253f288",
+      "name": "猎犬家系成员",
+      "game": "崩坏：星穹铁道",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_f0f11c96a64b1f5f35bd",
+      "name": "瑟希斯",
+      "game": "崩坏：星穹铁道",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_1fcb6314b14e43ccc5d5",
+      "name": "第四面镜",
+      "game": "崩坏：星穹铁道",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_58a1916e38d9d918c6b7",
+      "name": "索拉比斯",
+      "game": "崩坏：星穹铁道",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_0977c1859522f2d6167e",
+      "name": "缇里西庇俄丝",
+      "game": "崩坏：星穹铁道",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_6988d7bf0849488fec27",
+      "name": "警长",
+      "game": "崩坏：星穹铁道",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_7fb322fc38f7673b2a67",
+      "name": "费斯曼",
+      "game": "崩坏：星穹铁道",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_546fc401606cfdd31681",
+      "name": "金人会长",
+      "game": "崩坏：星穹铁道",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_b9a12d8142fa5ff30358",
+      "name": "露奈比斯",
+      "game": "崩坏：星穹铁道",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_6b519bd3f46982e14d8e",
+      "name": "「鼹鼠先生」",
+      "game": "绝区零",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_c71912be687ecb375096",
+      "name": "佐伊",
+      "game": "绝区零",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_b0b14d4d43e2629728fc",
+      "name": "受伤的士兵",
+      "game": "绝区零",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_e62103efed93c603b402",
+      "name": "哈特曼",
+      "game": "绝区零",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_45a6c124a2b7a1661237",
+      "name": "埃顿校长",
+      "game": "绝区零",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_bca2d60480b4cb8a5bf1",
+      "name": "奥利",
+      "game": "绝区零",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_5bbac26381acca4c5d00",
+      "name": "市长",
+      "game": "绝区零",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_2cf2154cf6a9875a1d8a",
+      "name": "庞培",
+      "game": "绝区零",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_2025fa5b7f9ed0d8ee1e",
+      "name": "珀尔曼",
+      "game": "绝区零",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_c0ced15b7adc1112e59c",
+      "name": "芮恩",
+      "game": "绝区零",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_1bc23ce55c06502faa18",
+      "name": "莉莉可",
+      "game": "绝区零",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_ecc7a7925931dd698646",
+      "name": "莎拉",
+      "game": "绝区零",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_e2db554764ba81c785c0",
+      "name": "蒂娜",
+      "game": "绝区零",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_d382a43036f6c6a5a676",
+      "name": "贝蒂",
+      "game": "绝区零",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_e9fa8543d8bb75c717d9",
+      "name": "邦布（哲）",
+      "game": "绝区零",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_ec8ca66a7274aaa5ea85",
+      "name": "邦布（铃）",
+      "game": "绝区零",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_7fb27a06c66a89760d90",
+      "name": "阿弥",
+      "game": "绝区零",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_5414ee92ec848010535c",
+      "name": "雾岛",
+      "game": "绝区零",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_79749fd5204bf15d699c",
+      "name": "露比",
+      "game": "绝区零",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_ee200c9287f0b2f349c5",
+      "name": "1号演员",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_dccf71a234ce74bc9c69",
+      "name": "“小家伙”",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_19c53420070c2eb865bf",
+      "name": "“珂莱塔”",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_683db7342be6c1c3ea43",
+      "name": "「花女」",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_3786e3c36210aa3c37d6",
+      "name": "「角」",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_470c2d17555cd1f50bf4",
+      "name": "丽维",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_5100d82c663f30141c03",
+      "name": "九离",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_bd1e2979f4fb6e650ebf",
+      "name": "亚哈",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_c2340187b6c667344db0",
+      "name": "伏翎",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_c4eb7a4aee7f22a323ba",
+      "name": "伤痕",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_904da768f1a4e418ce3d",
+      "name": "偃师",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_4f55febb479726e8bf6f",
+      "name": "克里斯托弗",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_8fbcda20bcb80639ab69",
+      "name": "十番",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_ff63ea683d1e849361fe",
+      "name": "奇异的白猫",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_fe717e7150c17bab5aa3",
+      "name": "奈亚拉",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_d1b7e7d10893801ba1a7",
+      "name": "女漂泊者",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_f5dc6b34c0ca25c15331",
+      "name": "小女孩",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_b9ab01b1e6ba62f0a9b5",
+      "name": "小满",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_60c80c9b7f9206a03a7f",
+      "name": "小盈",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_33c0ea2d26cfeb1d126c",
+      "name": "巴多里奥",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_3fc9b51e64fd6c5b4370",
+      "name": "文叔",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_34d42769d3433732d3a3",
+      "name": "斯塔巴克斯",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_3f860d62860ff44101c2",
+      "name": "爱蒂奇",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_7f744e1ce4231455d11e",
+      "name": "男漂泊者",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_4c36056981d2cdd54406",
+      "name": "相里",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_d07f2638d5db5bbaceb4",
+      "name": "禾盈",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_f6052e74f7646926789f",
+      "name": "科波拉",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_70aa32390faa5cc256b8",
+      "name": "芬莱克",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_48de1b2392d04abfe7d2",
+      "name": "英白拉多",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_7241c0a7d2ae80c58e0d",
+      "name": "贝诗",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_f5a5936f21fa33bb65aa",
+      "name": "贝阿朵莉特",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_ebd22086f1d45d33c484",
+      "name": "辛夷",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_3cf89bfb691be7dc26cf",
+      "name": "达娜",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_64ccc9446936a0bf028d",
+      "name": "阿布",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_22b28626681bd3c1218d",
+      "name": "阿莱克斯司铎",
+      "game": "鸣潮",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_25b437437fdc2c687a21",
+      "name": "仿犹大",
+      "game": "崩坏3",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_f0df7243230a472bd1b0",
+      "name": "伏特加女孩",
+      "game": "崩坏3",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_a3c98dafb14ea08b3e6f",
+      "name": "克莱因",
+      "game": "崩坏3",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_fe09299770941a94aaa4",
+      "name": "卡萝尔",
+      "game": "崩坏3",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_f8fc383957cd7e3ef70d",
+      "name": "圣剑幽兰黛尔",
+      "game": "崩坏3",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_b3819494fc6704fd3c7a",
+      "name": "寻梦者（男）",
+      "game": "崩坏3",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_cf74fed7f5ea7bddf134",
+      "name": "希娜狄雅",
+      "game": "崩坏3",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_985abc1ef79ae7ab79af",
+      "name": "松雀",
+      "game": "崩坏3",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_95f13b5d81009ff88feb",
+      "name": "灯",
+      "game": "崩坏3",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_b08b9de1aea4ac1a523a",
+      "name": "特斯拉Zero",
+      "game": "崩坏3",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_cbceec97bda1f9346562",
+      "name": "瑟拉珮姆",
+      "game": "崩坏3",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_ebe5a2160a3590660a93",
+      "name": "瑟莉姆",
+      "game": "崩坏3",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_9938e5e3ee6a2030649b",
+      "name": "科拉莉",
+      "game": "崩坏3",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_41115642652abaa06f81",
+      "name": "绯玉丸",
+      "game": "崩坏3",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_14e884c17a3dab62bb42",
+      "name": "苍玄",
+      "game": "崩坏3",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_92a7ad3237a305a9df36",
+      "name": "若水",
+      "game": "崩坏3",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_760197d870b2f7736017",
+      "name": "薇塔",
+      "game": "崩坏3",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_fa5c7fb01b24a7443542",
+      "name": "贝拉",
+      "game": "崩坏3",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_2bf10b72953f23a420f8",
+      "name": "赫丽娅",
+      "game": "崩坏3",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_e06e31886d8546e24dea",
+      "name": "重装小兔",
+      "game": "崩坏3",
+      "reason": "source-unavailable"
+    },
+    {
+      "id": "role_a98bc9516e795aedb519",
+      "name": "镇魂歌",
+      "game": "崩坏3",
+      "reason": "source-unavailable"
+    }
+  ]
+}

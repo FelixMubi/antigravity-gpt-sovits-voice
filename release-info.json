@@ -1,0 +1,59 @@
+{
+  "pluginVersion": "1.8.1",
+  "buildDate": "2026-12-01",
+  "platform": [
+    "Windows 10/11 x64"
+  ],
+  "nodeMinimum": 22,
+  "engineReference": {
+    "repository": "https://github.com/bilibili/GPT-SoVITS",
+    "installation": "https://github.com/bilibili/GPT-SoVITS/blob/main/docs/cn/README.md",
+    "windowsBundle": {
+      "torch": "2.7.0+cu128",
+      "python": "3.9.13",
+      "name": "GPT-SoVITS-v2pro-20250604-nvidia50.7z",
+      "sha256": "97b4edcd451c42357db7e26e6c1c877ca5d85144fe97beaff6d7005d35bee008",
+      "bytes": 8835144925
+    }
+  },
+  "catalogCheckedDate": "2026-11-25",
+  "catalogCandidates": 2270,
+  "modelWeightsIncluded": false,
+  "referenceAudioIncluded": false,
+  "engineCodeOrEnvironmentIncluded": false,
+  "personalRuntimeDataIncluded": false,
+  "nativeHelpers": "Sources included, compiled locally with .NET Framework on Windows.",
+  "externalReferences": [
+    {
+      "target": "assets/cyrene/greeting.mp3",
+      "url": "https://patchwiki.biligame.com/images/sr/7/70/1r7hwx30opgaml27jrhf1q0aebt0iys.mp3",
+      "sha256": "7cd6d3fe75ee66e9d5e8b4ad45cff2b6f3c29b7a0cc1fdecb270a764506059d8"
+    },
+    {
+      "target": "assets/cyrene/gentle.mp3",
+      "url": "https://patchwiki.biligame.com/images/sr/c/c5/2uouter22lfw6errsd9xjjjkulk27b3.mp3",
+      "sha256": "4b4a249003ab4abce3d67d527368b18685833d00a391b4906c72aea33c863ae1"
+    },
+    {
+      "target": "assets/cyrene/reassuring.mp3",
+      "url": "https://patchwiki.biligame.com/images/sr/9/9d/71jap120uvwc0r13l857349jktpi3sm.mp3",
+      "sha256": "b5b0610f61cd76bd9d4a191a99638027a1e2157e51f968741e9c3d88cec83cd5"
+    }
+  ],
+  "suggestedRepositoryName": "antigravity-gpt-sovits-voice",
+  "displayName": "Antigravity GPT-SoVITS Voice",
+  "pluginId": "voice-companion",
+  "licenseScope": "MIT applies to project-owned plugin code only; third-party resources retain their own terms.",
+  "licenseCopyrightHolder": "Antigravity GPT-SoVITS Voice contributors",
+  "pythonMinimum": "3.9",
+  "windowsBootstrap": {
+    "entry": "Install.ps1",
+    "downloadEngineWhenMissing": true,
+    "modelSelection": "manual",
+    "modelDownloads": 0,
+    "node": "24.22.1"
+  },
+  "thirdPartyResourceUse": "Noncommercial study and exchange only. Original authors, source links, rights and licenses must be retained.",
+  "bundledCharacterPortraits": 2056,
+  "characterPortraitCoverage": "assets/character-portraits/coverage.json"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "antigravity-gpt-sovits-voice",
+  "private": true,
+  "version": "1.8.1",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --experimental-vm-modules --test tests/*.test.mjs",
+    "install-local": "node scripts/setup.mjs",
+    "setup": "node scripts/setup.mjs"
+  }
+}

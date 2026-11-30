@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>语音伴侣设置</title>
+  <link rel="icon" href="data:,">
+  <script src="/preload.js"></script>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/models.css">
+</head>
+<body>
+  <div class="container">
+    <div id="voice-settings-content">
+    <!-- Header & Master Switch -->
+    <section class="card hero-card">
+      <div class="hero-top">
+        <div class="title-group">
+          <div class="title-row">
+            <span id="currentCharacterAvatar" class="vp-portrait vp-current"></span>
+            <h1>语音伴侣设置</h1>
+          </div>
+          <p id="currentCharacterName" class="vp-current-name">当前声线</p>
+          <p id="statusSub" class="subtitle">后台待机中，不占用模型内存</p>
+        </div>
+        <button id="toggleServiceBtn" type="button" class="primary-btn">开启服务</button>
+      </div>
+
+      <!-- Live Activity Banner -->
+      <div id="liveBanner" class="live-banner idle">
+        <div class="live-left">
+          <span id="liveDot" class="dot"></span>
+          <span id="liveText" class="live-text">未开启 · 所有会话保持安静纯文字模式</span>
+        </div>
+        <div class="playback-controls">
+          <button id="pausePlaybackBtn" type="button" class="secondary-btn sm" disabled>暂停播报</button>
+          <button id="interruptBtn" type="button" class="ghost-btn sm" disabled title="停止本段播报（Esc）">停止本段</button>
+        </div>
+      </div>
+      <p class="section-desc">暂停播报会保留播放位置，AI 仍会继续输出文字。</p>
+      <div class="reply-mode-controls">
+        <div class="control-row">
+          <label for="replyModeSelect">播报内容</label>
+          <select id="replyModeSelect" class="select-input" aria-describedby="replyModeHint replyModeTiming">
+            <option value="full">完整播报（推荐）</option>
+            <option value="conversation">简短播报（约120字）</option>
+          </select>
+        </div>
+        <p id="replyModeHint" class="section-desc">完整播报全部可朗读正文，长回复也会读完；代码块、表格和网址继续跳过。</p>
+        <p id="replyModeTiming" class="section-desc">从下一条回复生效，不打断当前播放。新会话可通过下方的<a href="#voicePromptTitle">回复提示词</a>设置开场回复风格。</p>
+      </div>
+      <div id="noticeBox" class="notice-box hidden"></div>
+    </section>
+
+    <section class="card performance-card" aria-labelledby="performanceTitle">
+      <div class="section-head"><h2 id="performanceTitle">播放与性能</h2><span id="performanceBadge" class="badge muted">暂无实测</span></div>
+      <div class="control-row"><label for="playbackModeSelect">播放方式</label><select id="playbackModeSelect" class="select-input" aria-describedby="playbackModeHint"><option value="adaptive">自适应（推荐）</option><option value="realtime">尽快播放</option><option value="buffered">整段缓冲</option></select></div>
+      <p id="playbackModeHint" class="section-desc">根据本机实测速度调整缓冲量。</p>
+      <p id="sentencePolicyHint" class="section-desc">多句正文会合并成约 140 字的连贯语段，逗号只作自然停顿，完整句子保持。开始前会多等一会儿，句间接缝更少；已缓冲的同条回复会尽量连续播放。</p>
+      <dl class="performance-stats">
+        <div><dt>最近合成耗时</dt><dd id="perfSynth">—</dd></div>
+        <div><dt>生成音频时长</dt><dd id="perfAudio">—</dd></div>
+        <div><dt>生成 1 秒声音需</dt><dd id="perfRatio">—</dd></div>
+        <div><dt>最近模型加载</dt><dd id="perfLoad">—</dd></div>
+      </dl>
+      <div class="buffer-summary"><span id="bufferStatus">当前没有待播声音</span><span id="bufferCount" class="section-desc"></span></div>
+      <progress id="bufferProgress" max="1" value="0" aria-label="当前回复的声音缓冲进度"></progress>
+      <p id="performanceActivity" class="section-desc">播放或测量后会自动记录，不包含 AI 文字生成时间。</p>
+      <div class="performance-actions"><button id="benchmarkVoiceBtn" type="button" class="secondary-btn sm">测量当前声线（不播放）</button><button id="playBufferNowBtn" type="button" class="ghost-btn sm hidden">立即播放已缓冲</button></div>
+      <details class="performance-comparison"><summary>比较已安装声线的速度</summary><p class="section-desc">按当前朗读语言的最近 24 段实测排序；数字越小，生成越快。文字、语速和机器负载都会影响结果。数据仅存本机。</p><div class="performance-table-wrap"><table class="performance-table"><thead><tr><th scope="col">声线</th><th scope="col" aria-sort="ascending">生成 1 秒声音需 ↑</th><th scope="col">最近一段</th><th scope="col">选择</th></tr></thead><tbody id="performanceRows"></tbody></table></div></details>
+    </section>
+
+    <!-- Session Binding Section -->
+    <section class="card">
+      <div class="section-head">
+        <h2>播报会话</h2>
+        <button id="newVoiceSessionBtn" type="button" class="ghost-btn sm">✦ 新建专属语音会话</button>
+      </div>
+
+      <!-- Current Open Conversation Quick Box -->
+      <div id="currentConvBox" class="current-conv-box">
+        <div class="current-conv-info">
+          <span id="currentConvBadge" class="badge muted">当前会话：纯文字安静模式</span>
+          <span id="currentConvHint" class="conv-id-hint">未绑定语音，不会打扰当前聊天</span>
+        </div>
+        <button id="bindCurrentBtn" type="button" class="secondary-btn sm">绑定当前会话</button>
+      </div>
+
+      <!-- Bound & Recent Conversations List -->
+      <div class="sub-label-row">
+        <span class="sub-label">最近会话列表（勾选即可独立启用语音）</span>
+        <span id="boundCountLabel" class="sub-count">已绑定 0 个</span>
+      </div>
+      <div id="convList" class="conv-list"></div>
+    </section>
+
+    <!-- Voice Model & Speed Section -->
+    <section class="card">
+      <div class="section-head">
+        <h2>角色声线与语速</h2>
+        <button id="testVoiceBtn" type="button" class="secondary-btn sm">试听当前声线</button>
+      </div>
+
+      <div id="voiceGrid" class="voice-grid"></div>
+
+      <div class="controls-grid">
+        <div class="control-row">
+          <label for="outputLanguageSelect">朗读语言</label>
+          <select id="outputLanguageSelect" class="select-input" aria-describedby="outputLanguageHint">
+            <option value="auto">自动识别</option>
+            <option value="zh" selected>纯中文（推荐）</option>
+            <option value="ja">日语</option>
+          </select>
+        </div>
+        <p id="outputLanguageHint" class="section-desc language-hint">纯中文静默跳过英文、其他外语和复杂公式，常见数字与单位保留自然读法。</p>
+        <p class="section-desc language-hint">从下一条播报生效。朗读副本会清理代码块、行内代码、表格与网址。整段没有可朗读正文时直接跳过。日文可选择日语或自动识别。</p>
+        <div class="control-row">
+          <label for="speedRange">播报语速</label>
+          <div class="range-wrap">
+            <input id="speedRange" type="range" min="0.65" max="1.40" step="0.01" value="0.88">
+            <span id="speedVal" class="mono-val">0.88x</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+    <section class="card" aria-labelledby="voicePromptTitle">
+      <div class="section-head"><h2 id="voicePromptTitle">新会话回复提示词</h2></div>
+      <p class="section-desc">点击“新建专属语音会话”时附在开场文字前，用于设置 AI 的回复风格。</p>
+      <label class="prompt-toggle"><input id="voicePromptEnabled" type="checkbox" disabled>新建会话时附加提示词</label>
+      <label for="voicePromptInput">提示词内容</label>
+      <textarea id="voicePromptInput" class="prompt-input" disabled rows="4" maxlength="500" spellcheck="false" aria-describedby="voicePromptHint"></textarea>
+      <div class="prompt-actions"><span id="voicePromptCount" class="section-desc"></span><button id="resetVoicePromptBtn" type="button" disabled class="ghost-btn sm">恢复默认</button><button id="saveVoicePromptBtn" type="button" class="secondary-btn sm" disabled>保存提示词</button></div>
+      <p id="voicePromptHint" class="section-desc">关闭后使用原始开场文字。播报内容选项控制每条回复的朗读长度。</p>
+      <p id="voicePromptStatus" class="section-desc" role="status" aria-live="polite">正在读取设置…</p>
+      <details class="prompt-preview" open><summary>新会话开场内容预览</summary><pre id="voicePromptPreview"></pre></details>
+    </section>
+    </div>
+  </div>
+
+  <script src="/portraits.js"></script>
+  <script src="/clones.js"></script>
+  <script src="/models.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
