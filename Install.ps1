@@ -1,5 +1,5 @@
 param(
-    [string]$Repository = 'https://github.com/FelixMubi/antigravity-gpt-sovits-voice',
+    [string]$Repository = 'https://github.com/FelixMubi/antigravity-koe',
     [string]$Ref = 'main',
     [string]$SourceDirectory,
     [string]$GptRoot,

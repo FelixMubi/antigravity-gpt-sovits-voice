@@ -1,6 +1,6 @@
 # 开发测试与验证记录
 
-当前版本为 `1.8.1`，面向 Windows 10/11 x64。验证日期为 **2026-12-01**。机器可读记录见发布摘要。[release-verification.json](release-verification.json) · [release-info.json](release-info.json)
+**Antigravity Koe** 当前版本为 `1.8.1`，面向 Windows 10/11 x64。最近验证日期为 **2026-12-01**。机器可读记录见发布摘要。[release-verification.json](release-verification.json) · [release-info.json](release-info.json) · [返回项目首页](README.md)
 
 ## 本地构建与回归测试
 

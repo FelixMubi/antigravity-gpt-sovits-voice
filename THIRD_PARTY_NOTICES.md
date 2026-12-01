@@ -82,4 +82,4 @@ GPT-SoVITS 上游许可证载明 `Copyright (c) 2024 RVC-Boss`（原文见 [LICE
 
 ## 署名更正与资源移除
 
-权利方可通过仓库 Issue 提供涉及的角色或文件、原始来源及权属说明。维护者据此核对署名、修正链接或移除对应缓存与下载索引。[资源反馈](https://github.com/FelixMubi/antigravity-gpt-sovits-voice/issues)
+权利方可通过仓库 Issue 提供涉及的角色或文件、原始来源及权属说明。维护者据此核对署名、修正链接或移除对应缓存与下载索引。[资源反馈](https://github.com/FelixMubi/antigravity-koe/issues)

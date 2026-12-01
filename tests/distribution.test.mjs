@@ -83,7 +83,7 @@ test('公开Wiki下载引用可通过来源校验，未知站点仍拒绝', () =
 });
 test('README列明MIT范围，保留项目署名和上游原始版权声明', () => {
   const read = name => readFileSync(join(ROOT, name), 'utf8');
-  assert.match(read('README.md'), /Antigravity GPT-SoVITS Voice/);
+  assert.match(read('README.md'), /Antigravity Koe/);
   assert.match(read('README.md'), /第三方内容遵循其原有许可证/);
   assert.match(read('README.md'), /非商业学习/);
   assert.match(read('README.md'), /严禁商用/);

@@ -40,8 +40,8 @@
       "sha256": "b5b0610f61cd76bd9d4a191a99638027a1e2157e51f968741e9c3d88cec83cd5"
     }
   ],
-  "suggestedRepositoryName": "antigravity-gpt-sovits-voice",
-  "displayName": "Antigravity GPT-SoVITS Voice",
+  "suggestedRepositoryName": "antigravity-koe",
+  "displayName": "Antigravity Koe",
   "pluginId": "voice-companion",
   "licenseScope": "MIT applies to project-owned plugin code only; third-party resources retain their own terms.",
   "licenseCopyrightHolder": "Antigravity GPT-SoVITS Voice contributors",

@@ -1,6 +1,6 @@
 # 安装、更新与排障指南
 
-本项目面向 Windows 10/11 x64。安装后的角色模型由用户在“模型管理”中选择和下载。快速上手与界面预览见 README。[返回项目首页](README.md)
+**Antigravity Koe**（插件名称：**语音伴侣**）面向 Windows 10/11 x64。安装后的角色模型由用户在“模型管理”中按需选择和下载。快速上手与界面预览见项目首页。[返回项目首页](README.md)
 
 ## 选择安装入口
 
@@ -80,7 +80,7 @@ node scripts/setup.mjs --gpt-root 'D:\AI\GPT-SoVITS' --runtime 'D:\AI\GPT-SoVITS
 
 | 检查项 | 预期结果 |
 |---|---|
-| `<插件目录>/plugin.json` | `name` 为 `voice-companion`，`version` 为 `1.7.0` |
+| `<插件目录>/plugin.json` | `name` 为 `voice-companion`，`version` 为 `1.8.1` |
 | `<插件目录>/sidecars/voice_panel/sidecar.json` | `command` 为本机 Node.js 绝对路径，包含 `SIDEBAR` 与 `AUX_PANE` 两个视图 |
 | `<插件目录>/sidecars/voice_panel/companion-path.json` | `projectDir` 指向实际运行组件目录 |
 | `<运行组件目录>/configs/voices.json` | 本机引擎和 Python 路径已写入，新安装的 `voices` 为 `{}`，`default_voice` 为空字符串 |
